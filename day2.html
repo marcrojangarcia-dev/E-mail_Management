@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 2 — Getting Into the Inbox Safely | Email Management Training</title>
+  <link rel="stylesheet" href="day2.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 8.33%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 2 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 1 · Foundations</p>
+    <h1>Getting into the inbox safely</h1>
+    <p class="lede">
+      To work on a client's inbox, you need to get inside it. There are two ways. The wrong way is the
+      client sends you their password and you log in as them. Three things break when you do that:
+      every email you send looks like the client sent it, so nobody can prove who actually did what;
+      the client's phone keeps asking for a login code and you can't get past it without texting them;
+      and the only way to remove your access when the job ends is to change the password everywhere.
+      This lesson shows you the other way — where the client gives you permission from their own
+      account, you work under your own login, and they can remove you in two clicks.
+    </p>
+
+    <div class="callout">
+      <p class="callout-label">Three terms that might trip you up</p>
+      <ul class="plain-list">
+        <li><strong>Delegation</strong> — permission to open someone else's inbox from your own account, without their password.</li>
+        <li><strong>Forwarding</strong> — a copy of every incoming email is sent to your address.</li>
+        <li><strong>NDA</strong> — a signed promise not to share the client's information.</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2><span class="num">01</span> Why a password in email is always wrong</h2>
+      <p>When you log in with someone else's password, three things go wrong:</p>
+      <ul class="dont-list">
+        <li><strong>Nobody can prove who sent what.</strong> When you log in with the client's password, every email you send, every email you delete, every reply you write — all of it looks like the client did it. If the client later asks "did you reply to the vendor?" there's no way to prove you did or didn't. When you use delegation instead, every action carries your name. That record is called the <strong>audit trail</strong>, and a shared password destroys it.</li>
+        <li><strong>The second code goes to their phone.</strong> Most email accounts now use <strong>two-factor login</strong> — a code sent to the owner's phone after the password. You can't get past that without texting the client at 6 a.m.</li>
+        <li><strong>Cutting you off is a nightmare.</strong> The only way to revoke access is to change the password everywhere it's used — and hope you didn't miss one.</li>
+      </ul>
+      <p>Delegation exists so none of that happens. Your login, their inbox, a record of every action, and a switch the client can flip off in seconds.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Gmail: delegation vs. forwarding</h2>
+      <p>Gmail gives you two realistic options. They're not equal, and one is barely usable for real inbox work.</p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Method</div>
+          <div>What it does</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Delegation</strong></div>
+          <div>You open their inbox from your own Google account. You can read, send, delete, archive, label, and build filters. You cannot change the password or chat. The invitation expires after one week. When you send, the recipient sees your address alongside the client's name.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Forwarding</strong></div>
+          <div>A copy of every incoming email goes to your address. You can read it, but you cannot reply as the client. You end up with duplicate threads. It's the weakest option for active management.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        If a client insists on forwarding, treat it as read-only monitoring. Any reply you write has to be sent by them, not you.
+      </p>
+
+      <h3>How to set up Gmail delegation — step by step</h3>
+      <p>These are the exact steps the client follows on a computer. You can't set this up from the Gmail phone app.</p>
+      <ol class="task-list">
+        <li>Open Gmail on a computer and sign in to the client's account.</li>
+        <li>Click <strong>Settings</strong> (the gear icon, top right) → <strong>See all settings</strong>.</li>
+        <li>Click the <strong>Accounts and Import</strong> tab (on some accounts it's just called <strong>Accounts</strong>).</li>
+        <li>Find the section called <strong>"Grant access to your account"</strong> and click <strong>Add another account</strong>.</li>
+        <li>Type your email address. Click <strong>Next Step</strong> → <strong>Send email to grant access</strong>.</li>
+      </ol>
+      <p>
+        You'll get an invitation in your own inbox. Click the link inside it. The invitation
+        <strong>expires after one week</strong>, and it can take up to <strong>24 hours</strong> before
+        the delegated inbox shows up in your account switcher. That delay is normal, not a mistake.
+      </p>
+
+      <div class="callout">
+        <p class="callout-label">Worked example — copy this and send it to a client who asks how to give you access</p>
+        <p><strong>Subject:</strong> How to give me access to your inbox safely</p>
+        <p style="margin-top:10px;">Hi [Client],</p>
+        <p>The safest way is Gmail delegation. You keep your password, I never see it, and you can remove my access any time.</p>
+        <p>On a computer (not the phone app):</p>
+        <p>1. Open Gmail → Settings (top right) → See all settings.<br>
+        2. Click the "Accounts and Import" tab.<br>
+        3. Find "Grant access to your account" and click "Add another account."<br>
+        4. Enter my email address and send the invitation.</p>
+        <p>I'll accept it on my end. It can take up to 24 hours to activate.</p>
+        <p>Thanks,<br>[Your name]</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> The other access options</h2>
+      <p>Delegation and forwarding cover most clients. But three more tools come up often enough that you should know them by name.</p>
+
+      <div class="compare-table three-col">
+        <div class="compare-row compare-head">
+          <div>Option</div>
+          <div>What it is</div>
+          <div>When it fits</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Alias</strong></div>
+          <div>A second email address that delivers into the same inbox. Example: the client has jane@northline.com and adds support@northline.com as an alias. Anyone who emails support@ — the message lands in jane@'s inbox. Same inbox, two addresses. When Jane replies, she can choose which address the reply comes from.</div>
+          <div>If the client says "I have three addresses that all come to one inbox," that's aliases. You work in the main inbox and see everything. No extra access needed.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Google Group</strong></div>
+          <div>One email address that forwards to a list of people at once. Example: the client sets up team@northline.com as a Google Group with three members. Anyone who emails team@ — all three people get the message.</div>
+          <div>A small team shares one address and several people reply. The problem: every member gets every email, and nobody knows who is supposed to reply to what.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Shared mailbox</strong></div>
+          <div>An inbox that several people can open and work in at the same time. Example: the client has info@northline.com. Instead of forwarding it to four people, the company sets it up as a shared mailbox. All four people open it, see the same emails, and the system tracks who read what and who replied.</div>
+          <div>This is the right tool when the address belongs to a role, not a person, and the client needs a record of who handled which message.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        If a client says "why not just use a group?", the answer is: a group sends every email to everyone and nobody owns a reply. A shared mailbox shows who handled each message.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> Outlook: delegate access vs. shared mailbox</h2>
+      <p>Microsoft splits access into two tools. Pick the one that matches who owns the address.</p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Method</div>
+          <div>What you get</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Delegate access</strong></div>
+          <div>One person owns the inbox and wants you working inside it. The owner sets permission levels: <strong>Reviewer</strong> (read only), <strong>Author</strong> (read and create), <strong>Editor</strong> (read, create, edit). The owner sets this through File → Account Settings → Delegate Access.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Shared mailbox</strong></div>
+          <div>The address belongs to a role, not a person — info@, support@, orders@. Several people work one inbox. Created in the Microsoft 365 admin center under Teams &amp; groups → Shared mailboxes.</div>
+        </div>
+      </div>
+
+      <h3>Send As vs. Send on Behalf</h3>
+      <ul class="plain-list">
+        <li><strong>Send As</strong> — the email looks like it came from the client. No mention of you.</li>
+        <li><strong>Send on Behalf</strong> — the email shows both names: "You on behalf of Client."</li>
+      </ul>
+      <p class="small-note">
+        Send As is usually only granted after trust is built. Don't ask for it on day one. Permissions in Outlook can take one to two hours to show up — that delay is normal, not a bug.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> The NDA</h2>
+      <p>
+        An NDA is a signed promise not to share the client's information. It covers things like internal
+        documents, passwords, customer lists, and payment details.
+      </p>
+      <p>It does three useful things:</p>
+      <ul class="plain-list">
+        <li><strong>It sets the rule in writing.</strong> No guessing about what's confidential.</li>
+        <li><strong>It gives the client a remedy.</strong> If information is misused, there's a document saying what was agreed.</li>
+        <li><strong>It filters professionals from amateurs.</strong> A serious VA signs a reasonable NDA without drama.</li>
+      </ul>
+      <p class="small-note">
+        What an NDA does not do: it does not stop a phishing email, a wrong attachment, or a forgotten login. It's one layer of protection — not the whole plan.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> Your secure setup checklist</h2>
+      <p>Before you accept access from any client, confirm these five things:</p>
+      <ol class="task-list">
+        <li><strong>Access is delegated, not shared.</strong> No password in email, chat, or a document. Ever.</li>
+        <li><strong>A password manager holds anything that can't be delegated.</strong> Bitwarden, 1Password, or similar. Share the vault item, not the password in plain text.</li>
+        <li><strong>Two-factor is on your own accounts.</strong> Use an authenticator app, not SMS, so you're not locked out when you travel or change numbers.</li>
+        <li><strong>You know what you're allowed to send alone.</strong> Get it in writing: what you can reply to, what must be passed up, who approves.</li>
+        <li><strong>You know how access gets removed.</strong> When the job ends, the client revokes the delegation or removes you from the shared mailbox. That's the clean exit.</li>
+      </ol>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>Good access protects the client, protects you, and makes you look like a professional before you've answered a single email.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">07</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. A client emails you their Gmail password and says "just log in." What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Don't use it.</strong> Send them the delegation instructions from this lesson. A password in email breaks the record of who sent what and gets blocked by two-factor login the moment they turn it on.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. What's the difference between Gmail delegation and Gmail forwarding?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Delegation lets you work inside their inbox under your own login.</strong> Forwarding sends you a copy. You can read it, but you cannot reply as the client, and you end up with duplicate threads.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. The client's address is support@theircompany.com and three people need to manage it. Delegate access or shared mailbox?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Shared mailbox.</strong> Delegate access is for a personal inbox owned by one person. A role address that several people manage belongs in a shared mailbox.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. A client says "just add me to the Google Group, it's the same thing." What's the difference?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>A group sends every email to everyone and nobody owns a reply.</strong> A shared mailbox shows who handled each message. Groups work for small teams; shared mailboxes are what you use when the client needs a record of who did what.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. You accepted delegated access two days ago but the client's inbox still doesn't show up in your account switcher. What's going on?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Normal delay.</strong> Gmail delegation can take up to 24 hours to activate, and the invitation expires after one week. If it's been more than a day, ask the client to check the invitation is still valid and resend if needed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> Glossary — only the terms from this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Delegation</dt>
+          <dd>Permission to open someone else's inbox from your own account, without their password.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Forwarding</dt>
+          <dd>A copy of every incoming email sent to your address.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Shared mailbox</dt>
+          <dd>An inbox several people open and work in at the same time, with a record of who handled each message.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Alias</dt>
+          <dd>A second email address that delivers into the same inbox. Example: support@ arrives in jane@.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Google Group</dt>
+          <dd>One email address that forwards to a list of people at once. Example: team@ arrives in three people's inboxes.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>NDA</dt>
+          <dd>A signed promise not to share the client's information.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Audit trail</dt>
+          <dd>A record of who sent what. Delegation keeps it; a shared password destroys it.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Two-factor login</dt>
+          <dd>A second code, usually sent to the client's phone, needed to log in.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">09</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short video. You're looking for the screen where the client clicks through Settings and sends the invitation.</p>
+      <ul class="plain-list">
+        <li><strong>"Gmail delegation setup step by step"</strong> — watch the Accounts and Import tab, the "Grant access" section, and what the delegate sees when they accept.</li>
+        <li><strong>"Outlook delegate access tutorial"</strong> — watch File → Account Settings → Delegate Access and the Reviewer / Author / Editor choices.</li>
+        <li><strong>"Shared mailbox vs delegate access Outlook"</strong> — a short comparison so the difference is clear in your head.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day1.html">← Day 1: What the job is</a>
+      <a class="nav-btn nav-next" href="day3.html">Day 3: Writing as the client →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 2 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day2.js"></script>
+</body>
+</html>

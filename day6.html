@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 6 — Search Operators and Inbox Zero | Email Management Training</title>
+  <link rel="stylesheet" href="day6.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 25%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 6 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 2 · Gmail</p>
+    <h1>Search operators and Inbox Zero</h1>
+    <p class="lede">
+      The client sends you a message: "Find the invoice Amazon sent me in March." You could scroll
+      through three months of email and hope. Or you could type one command into the search box and
+      have it in two seconds. That command is a search operator. Later that afternoon, the client's
+      inbox is still full of emails you opened but never decided on. Inbox Zero is the system that
+      fixes that — not by emptying the inbox, but by making sure nothing in it is undecided.
+    </p>
+
+    <section>
+      <h2><span class="num">01</span> Search operators — Gmail's real search</h2>
+      <p>
+        Most email apps let you search by sender or subject. Gmail lets you search by almost anything:
+        who it was from, who it was sent to, whether it has an attachment, what kind of file, which
+        label it carries, whether it is read or unread, and when it arrived. Each of those is a
+        <strong>search operator</strong> — a short command you type in the search box at the top of
+        Gmail.
+      </p>
+      <p>
+        You can type one operator, or combine several. When you combine them, Gmail reads left to right
+        and only shows emails that match <em>all</em> of them. That is how you get from "a few hundred
+        emails" to "the one email you need."
+      </p>
+
+      <h3>The operators you will actually use</h3>
+      <p>There are dozens of Gmail search operators. These are the ones a VA uses every week.</p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Operator</div>
+          <div>What it finds — with an example</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>from:</strong></div>
+          <div>Mail from a specific address or domain.<br><em>from:northline.com</em> — everything from anyone at Northline Studio.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>to:</strong></div>
+          <div>Mail sent to a specific address.<br><em>to:sarah@northline.com</em> — everything addressed to Sarah.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>cc:</strong></div>
+          <div>Mail where someone was in the CC field.<br><em>cc:manager@northline.com</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>subject:</strong></div>
+          <div>Words in the subject line.<br><em>subject:invoice</em> — any email with "invoice" in the subject.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>has:attachment</strong></div>
+          <div>Any email with a file attached.<br><em>from:northline.com has:attachment</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>filename:</strong></div>
+          <div>A specific file type or name.<br><em>filename:pdf</em> — any email with a PDF attached.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>label:</strong></div>
+          <div>Mail that already carries a label.<br><em>label:waiting-on-client</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>is:unread</strong></div>
+          <div>Only unread mail.<br><em>is:unread</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>is:starred</strong></div>
+          <div>Only starred mail.<br><em>is:starred</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>is:important</strong></div>
+          <div>Mail Gmail has marked as important.<br><em>is:important</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>in:inbox</strong></div>
+          <div>Only mail in the inbox.<br><em>in:inbox is:unread</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>in:anywhere</strong></div>
+          <div>Everything, including Spam and Trash.<br><em>in:anywhere from:northline.com</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>after:</strong> / <strong>before:</strong></div>
+          <div>Mail from before or after a date. Format is year/month/day.<br><em>after:2026/03/01 before:2026/04/01</em> — everything from March 2026.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>newer_than:</strong> / <strong>older_than:</strong></div>
+          <div>Mail from the last few days, or older than that. Use d for days, m for months, y for years.<br><em>newer_than:7d</em> — everything from the last seven days.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>OR</strong> (capital letters)</div>
+          <div>Either condition.<br><em>from:a@x.com OR from:b@x.com</em></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>−</strong> (minus sign)</div>
+          <div>Exclude something.<br><em>from:northline.com -subject:invoice</em> — from Northline, but not about invoices.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>" "</strong> (quotation marks)</div>
+          <div>Exact phrase.<br><em>"contract for Thursday"</em> — only emails containing that exact phrase.</div>
+        </div>
+      </div>
+
+      <h3>How to combine operators</h3>
+      <p>
+        When you put two operators next to each other, Gmail treats it as "and." Both conditions must
+        be true. That is how you get precise.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Query</div>
+          <div>What it finds</div>
+        </div>
+        <div class="compare-row">
+          <div><em>from:northline.com has:attachment</em></div>
+          <div>Every email from Northline Studio that has a file attached.</div>
+        </div>
+        <div class="compare-row">
+          <div><em>from:northline.com has:attachment filename:pdf</em></div>
+          <div>Every PDF attachment from Northline Studio. Narrower than the one above.</div>
+        </div>
+        <div class="compare-row">
+          <div><em>subject:invoice after:2026/03/01 before:2026/04/01</em></div>
+          <div>Every email with "invoice" in the subject, sent in March 2026.</div>
+        </div>
+        <div class="compare-row">
+          <div><em>label:waiting-on-client is:unread</em></div>
+          <div>Everything in the "Waiting on client" label that the client has not read yet.</div>
+        </div>
+        <div class="compare-row">
+          <div><em>from:northline.com OR from:brightco.com</em></div>
+          <div>Everything from either of two clients.</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p class="callout-label">Worked example — a real client request</p>
+        <p><strong>Client says:</strong> "Can you find the signed contract PDF that Northline sent me last month?"</p>
+        <p><strong>You type:</strong> <em>from:northline.com has:attachment filename:pdf newer_than:30d</em></p>
+        <p><strong>What it does:</strong> Looks only at mail from Northline, only with attachments, only PDFs, only from the last 30 days. That is four conditions at once. The result is a short list you can scan in ten seconds.</p>
+      </div>
+
+      <h3>When you do not want to memorise operators</h3>
+      <p>
+        Gmail has a built-in form that builds the query for you. It is called <strong>Advanced
+        search</strong>, and it is the small icon to the right of the search box that looks like
+        sliders.
+      </p>
+      <p>Click it and you get fields for From, To, Subject, Has the words, Doesn't have, Size, Date, Search (which mailbox), and Has attachment. Fill in what you know, click <strong>Search</strong>, and Gmail runs the same query you would have typed by hand.</p>
+      <p class="small-note">
+        Use Advanced search when you are learning. After a few weeks you will type the operators faster than you can fill in the form.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Inbox Zero — what it actually means</h2>
+      <p>
+        The name is misleading. <strong>Inbox Zero</strong> does not mean zero emails. It does not mean
+        an empty inbox. It means <strong>zero undecided emails</strong>.
+      </p>
+      <p>
+        The term was coined by productivity writer Merlin Mann in 2006. He has said repeatedly that the
+        "zero" was never about a message count. It is about how much of your attention email takes up.
+        His original point was: don't let email run your life, check it periodically, and when you do
+        check it, take action on each piece right away — delete, archive, respond, or flag for
+        follow-up[reference:0].
+      </p>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">The real definition</p>
+        <p>Inbox Zero means every email in the inbox has been decided: cleared, deferred, or turned into a to-do. What is left is only today's work.</p>
+      </div>
+
+      <p>
+        For a VA, that translates to a simple rule: <strong>nothing stays in the inbox without a
+        decision.</strong> If you opened it, you decided. If you decided, it left the inbox or it has a
+        label and a plan.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> The three actions that make Inbox Zero work</h2>
+      <p>
+        Every email you open gets one of three actions. Each action ends with the email out of the inbox,
+        so what remains is only what you plan to handle today.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Action</div>
+          <div>When to use it — and what happens to the email</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Clear it</strong></div>
+          <div>The email is finished. You replied, you filed it, or nothing was needed. <strong>Archive it.</strong> It leaves the inbox and stays searchable.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Defer it</strong></div>
+          <div>It needs action, but not today. <strong>Snooze it</strong> to a specific date and time. It disappears from the inbox and comes back when you need it.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Make it a to-do</strong></div>
+          <div>It needs focused work you cannot do right now. Put the next step in a task list or calendar. <strong>Archive the email.</strong> The task list is now the reminder, not the inbox.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        This is the same 4D framework from Day 1, simplified for the inbox itself. <strong>Do</strong> becomes Clear it. <strong>Defer</strong> becomes Snooze it. <strong>Delegate</strong> becomes Clear it after forwarding. <strong>Delete</strong> becomes Archive or delete.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> The Gmail tools that support Inbox Zero</h2>
+      <p>Three built-in Gmail features make the three actions practical at speed.</p>
+
+      <h3>Snooze — the Defer button</h3>
+      <p>
+        Hover over an email and click the <strong>clock icon</strong>. Choose a date and time. The email
+        disappears from the inbox and comes back exactly then. You can also snooze from inside an open
+        email using the toolbar.
+      </p>
+      <p class="small-note">
+        Snooze is the single most useful button for Inbox Zero. It lets you defer without leaving the email in the inbox as a mental reminder. The email comes back; your attention does not have to hold it.
+      </p>
+
+      <h3>Multiple Inboxes — the "today's work" view</h3>
+      <p>
+        Go to Settings → Inbox → <strong>Inbox type</strong> → <strong>Multiple Inboxes</strong>. You
+        can add up to five sections on one screen, each based on a search query or a label[reference:1].
+      </p>
+      <p>For a VA, a useful setup:</p>
+      <ul class="plain-list">
+        <li>Section 1: <strong>To reply</strong> (label)</li>
+        <li>Section 2: <strong>Waiting on client</strong> (label)</li>
+        <li>Section 3: <strong>in:inbox is:unread</strong> (everything new)</li>
+      </ul>
+      <p>
+        Now one screen shows what you owe, what you are waiting for, and what just arrived. That is
+        today's work in one place.
+      </p>
+      <p class="small-note">
+        Multiple Inboxes only works on the Gmail desktop site, not the phone app[reference:2]. Set the maximum page size to 10 so each section stays short.
+      </p>
+
+      <h3>Priority Inbox — the "important first" view</h3>
+      <p>
+        Go to Settings → Inbox → <strong>Inbox type</strong> → <strong>Priority Inbox</strong>. Gmail
+        splits the inbox into "Important and unread," "Starred," and "Everything else." Less setup than
+        Multiple Inboxes, still useful.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> A daily Inbox Zero routine for a VA</h2>
+      <p>This is what the system looks like in practice, three times a day.</p>
+
+      <ol class="task-list">
+        <li>
+          <strong>Morning session.</strong> Open the inbox. Run every new email through the three
+          actions: Clear it, Defer it, or Make it a to-do. Work through <strong>To reply</strong> first.
+          The inbox should be empty of undecided mail when you finish.
+        </li>
+        <li>
+          <strong>Midday session.</strong> Open <strong>Waiting on client</strong>. Check anything that
+          should have come back. Send a nudge if needed. Clear or snooze anything new.
+        </li>
+        <li>
+          <strong>End-of-day session.</strong> Final pass on <strong>To reply</strong>. Anything left
+          gets a note to the client so they know it is coming. Send the daily summary from Day 1.
+        </li>
+      </ol>
+
+      <p class="small-note">
+        The goal is not an empty screen. The goal is that when you close your laptop, nothing in the
+        inbox is sitting there undecided.
+      </p>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>Search finds anything. Inbox Zero decides everything. A VA who can do both never looks disorganized, even on a bad day.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">06</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. The client asks: "Find every invoice Northline sent me in March 2026." Write the search query.</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><em>from:northline.com subject:invoice after:2026/03/01 before:2026/04/01</em></p>
+          <p>That finds mail from Northline, with "invoice" in the subject, sent after March 1 and before April 1. Three operators plus a date range.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. What does Inbox Zero actually mean?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Zero undecided emails.</strong> Not an empty inbox. Every email has been cleared, deferred, or turned into a to-do. What is left is only today's work.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. An email needs a reply, but you cannot write it until tomorrow. Which Inbox Zero action do you use?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Defer it — Snooze it.</strong> Set it to come back tomorrow morning. It leaves the inbox now and returns when you can actually handle it. Do not leave it in the inbox as a reminder.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. You type <em>from:northline.com -subject:invoice</em>. What does that find?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Everything from Northline that does <em>not</em> have "invoice" in the subject.</strong> The minus sign means exclude. This is useful when you want one client's mail but not the invoice threads.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. What is the difference between Multiple Inboxes and Priority Inbox?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Multiple Inboxes</strong> lets you build your own sections from labels or searches — for example "To reply," "Waiting on client," and "New." <strong>Priority Inbox</strong> is a fixed split: Important and unread, Starred, Everything else. Multiple Inboxes is more work to set up and more useful for a VA.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. A client asks you to find "that PDF from the venue." You remember the venue's domain was casanova.com but you do not remember the sender's name. What do you type?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><em>from:casanova.com has:attachment filename:pdf</em></p>
+          <p>You don't need the sender's name. The domain catches every address from that venue. The attachment operator narrows it to files. The filename operator narrows it to PDFs. Three conditions, one query.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. You set up Multiple Inboxes with three sections. One section is <em>label:To reply</em>. When you open that section and click an email, what are you looking at?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>A filtered view of every email carrying the "To reply" label.</strong> Not a separate inbox. Not a copy. The same emails, filtered by the query you typed. That is how all Multiple Inbox sections work — each one is a saved search.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">8. You type <em>in:inbox is:unread</em>. What does that find, and why would a VA use it?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Every unread email currently in the inbox.</strong> A VA uses it to see what has arrived and not been triaged yet. Pair it with <em>newer_than:1d</em> to see only what came in today: <em>in:inbox is:unread newer_than:1d</em>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> Glossary — every term used in this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Search operator</dt>
+          <dd>A short command in the Gmail search box, like from: or subject:.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Query</dt>
+          <dd>The full search command you type.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Inbox Zero</dt>
+          <dd>Every email in the inbox has been decided: cleared, deferred, or turned into a to-do. Not an empty inbox.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Snooze</dt>
+          <dd>Make an email disappear and come back at a date and time you choose.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Multiple Inboxes</dt>
+          <dd>A Gmail inbox type that shows several labeled sections on one screen.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Priority Inbox</dt>
+          <dd>A Gmail inbox type that splits the inbox into Important and unread, Starred, and Everything else.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Clear it</dt>
+          <dd>An Inbox Zero action. The email is finished. Archive it.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Defer it</dt>
+          <dd>An Inbox Zero action. The email needs action, but not today. Snooze it.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Make it a to-do</dt>
+          <dd>An Inbox Zero action. Put the next step in a task list or calendar, then archive the email.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You are looking for the screen where someone types a query in the search box or sets up an Inbox Zero view.</p>
+      <ul class="plain-list">
+        <li><strong>"Gmail search operators tutorial"</strong> — watch someone type from:, subject:, has:attachment, and combine them.</li>
+        <li><strong>"Gmail Inbox Zero setup Multiple Inboxes"</strong> — watch the Settings → Inbox → Inbox type → Multiple Inboxes screen and the sections being added.</li>
+        <li><strong>"Gmail snooze tutorial"</strong> — a short clip showing the clock icon, choosing a date, and the email returning.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day5.html">← Day 5: Labels and filters</a>
+      <a class="nav-btn nav-next" href="day7.html">Day 7: Templates and signatures →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 6 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day6.js"></script>
+</body>
+</html>

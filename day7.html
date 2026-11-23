@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 7 — Canned Responses, Templates, and Signatures | Email Management Training</title>
+  <link rel="stylesheet" href="day7.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 29.16%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 7 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 2 · Gmail</p>
+    <h1>Canned responses, templates, and signatures</h1>
+    <p class="lede">
+      Most of what a VA sends is the same handful of answers, retyped. This lesson shows you how to
+      write each one once and insert it in two clicks, how to make sure every email ends with the
+      client's details instead of yours, and how to spot the moments where Gmail's built-in version
+      runs out of steam.
+    </p>
+
+    <div class="callout">
+      <p class="callout-label">Three terms that might trip you up</p>
+      <ul class="plain-list">
+        <li><strong>Canned response</strong> — the older name for a Gmail template. Same feature. If a guide says "canned response," it means template.</li>
+        <li><strong>Merge variable</strong> — a placeholder that fills in automatically, like <em>{{first_name}}</em>. Gmail's templates don't support these. You replace them by hand.</li>
+        <li><strong>Send canned response</strong> — a filter action that fires a template automatically when a specific email arrives. A rule Gmail runs, not a button you press.</li>
+      </ul>
+    </div>
+
+    <section>
+      <h2><span class="num">01</span> What a template actually saves you</h2>
+      <p>
+        It is Tuesday morning. You have 40 new emails. Twelve of them ask the same thing in slightly
+        different words: "Can you confirm my appointment on Thursday?" Without a template you type
+        twelve near-identical replies, each one taking two minutes. That is twenty-four minutes spent
+        on a question with one answer.
+      </p>
+      <p>
+        With a template, you save that answer once. Then each reply takes one click to load and ten
+        seconds to personalize the name. Twelve replies take four minutes instead of twenty-four.
+      </p>
+      <p>
+        That is what a <strong>template</strong> is — a pre-written email you save and insert into a
+        new message. Gmail used to call this feature <strong>Canned Responses</strong>. Google
+        renamed it, but it is the same thing.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Turn it on — one time per account</h2>
+      <p>Templates are off by default. You enable them once, then they stay on.</p>
+      <ol class="task-list">
+        <li>Open Gmail on a computer. Templates do not work in the phone app.</li>
+        <li>Click the <strong>gear icon</strong> (Settings) in the top right.</li>
+        <li>Click <strong>See all settings</strong>.</li>
+        <li>Click the <strong>Advanced</strong> tab at the top.</li>
+        <li>Find <strong>Templates</strong> and click <strong>Enable</strong>.</li>
+        <li>Scroll to the bottom and click <strong>Save Changes</strong>.</li>
+      </ol>
+      <p class="small-note">
+        The page reloads and a Templates option now appears in every compose window. You never have
+        to do this again on that account.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> Create your first template</h2>
+      <p>You create a template by writing the email once and saving it instead of sending it.</p>
+      <ol class="task-list">
+        <li>Click <strong>Compose</strong> in the top left.</li>
+        <li>Type the content you want to reuse. Leave the subject line blank — the template name becomes the subject.</li>
+        <li><strong>Delete the signature</strong> from the draft. If you leave it, the signature duplicates every time you insert the template later.</li>
+        <li>Click the <strong>three-dot menu</strong> at the bottom right of the compose window.</li>
+        <li>Hover over <strong>Templates</strong> → <strong>Save draft as template</strong> → <strong>Save as new template</strong>.</li>
+        <li>Type a name. <strong>The name becomes the subject line.</strong> Name it as if the name were the subject you want: "Invoice follow-up," not "Template 3."</li>
+        <li>Click <strong>Save</strong>.</li>
+      </ol>
+
+      <div class="callout">
+        <p class="callout-label">Worked example — five templates that cover most of a small client's routine mail</p>
+        <p><strong>1. Acknowledgement — received</strong><br>
+        "Got it, thanks. I'll come back to you by [day]."</p>
+        <p><strong>2. Meeting request — three times</strong><br>
+        "Hi [name], happy to meet. Does Tuesday 10am, Wednesday 2pm, or Thursday 11am work? Reply with whichever suits and I'll send the invite."</p>
+        <p><strong>3. Invoice follow-up — polite nudge</strong><br>
+        "Hi [name], a quick nudge on invoice [number] from [date]. No rush if it's already in your queue — just want to make sure it didn't get buried."</p>
+        <p><strong>4. Refund request — received, under review</strong><br>
+        "Hi [name], thanks for getting in touch. I've passed this to [person] and you'll hear back within [timeframe]."</p>
+        <p><strong>5. Out of office — back Monday</strong><br>
+        "Hi, I'm out of the office until Monday [date]. If this is urgent, contact [name] at [address]. Otherwise I'll reply when I'm back."</p>
+        <p class="small-note">
+          Five templates cover most of what a small client receives. Build the library up over the first two weeks as you notice what you retype.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> Insert it — two clicks</h2>
+      <p>Once a template is saved, inserting it takes two clicks.</p>
+      <ol class="task-list">
+        <li>Open the email you want to reply to, or click <strong>Compose</strong>.</li>
+        <li>Click the <strong>three-dot menu</strong> at the bottom right of the compose window.</li>
+        <li>Hover over <strong>Templates</strong> → under <strong>Insert</strong>, click the template name.</li>
+      </ol>
+      <p>
+        The body loads and the template name loads into the subject line. Then you personalize — the
+        name, the date, the specific detail. A template is a starting point, not the finished email.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> Change or remove a template</h2>
+
+      <h3>To edit one</h3>
+      <ol class="task-list">
+        <li>Compose a new email and insert the template you want to change.</li>
+        <li>Edit it in the body.</li>
+        <li>Three-dot menu → <strong>Templates</strong> → <strong>Save draft as template</strong> → <strong>Overwrite Template</strong> → choose the one you are updating.</li>
+      </ol>
+
+      <h3>To delete one</h3>
+      <ol class="task-list">
+        <li>Compose a new email.</li>
+        <li>Three-dot menu → <strong>Templates</strong> → <strong>Delete template</strong> → choose the one → confirm.</li>
+      </ol>
+
+      <p class="small-note">
+        You cannot rename a template. If the name is wrong, delete it and create a new one.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> The limits, and when they actually bite</h2>
+      <p>
+        Gmail's built-in templates are free and useful, but they are basic. The limits only matter
+        when a specific situation turns up. Here are the five that come up most often.
+      </p>
+
+      <p><strong>Situation 1 — you want a personalized greeting.</strong> You write a template that starts with "Hi {{first_name}}." Gmail does not fill that in. Every recipient sees the literal text "Hi {{first_name}}" until you replace it. Fix: type the name every time, or use a third-party tool.</p>
+
+      <p><strong>Situation 2 — you are on your phone.</strong> A client messages at 8pm asking you to send the acknowledgement. You open Gmail on your phone. Templates are not there. You type the whole thing from memory, or wait until you are at a computer. Fix: keep a note of your template text on your phone, or accept that some replies wait until morning.</p>
+
+      <p><strong>Situation 3 — you and another VA share a client.</strong> You each build your own template library. The client gets replies in two slightly different voices. Fix: agree on the text in a shared document, and each person builds the same templates by hand.</p>
+
+      <p><strong>Situation 4 — the library grows.</strong> You have 40 templates. They all sit in one flat list with no folders. Finding "Refund received" means scrolling past 39 others. Fix: keep the library small — five to ten active templates at a time.</p>
+
+      <p><strong>Situation 5 — the name is not what you want as the subject.</strong> You save a template called "Nudge." It shows up in the subject line as "Nudge." Fix: name templates as if the name were a subject you would be happy to send.</p>
+
+      <p class="small-note">
+        For a single VA with one or two clients, these limits are manageable. For a team of VAs or a high-volume client, they are the reason people move to a paid tool.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> The advanced move — auto-reply with a filter</h2>
+      <p>
+        A filter can do more than apply a label. One of its actions is <strong>Send canned
+        response</strong>. That means you can set up an automatic reply that fires the moment a
+        matching email arrives.
+      </p>
+      <p>
+        <strong>Real situation:</strong> a client has a contact form at hello@northline.com. Anyone
+        who fills it out gets nothing until someone reads it and replies manually — usually hours
+        later. You can set up a filter so they get an instant: "Thanks, we've got this, you'll hear
+        back within one business day." The client looks responsive. You never had to type it.
+      </p>
+
+      <p><strong>How to set it up:</strong></p>
+      <ol class="task-list">
+        <li>Create the template first. The filter needs an existing template to send.</li>
+        <li>Settings → See all settings → <strong>Filters and Blocked Addresses</strong>.</li>
+        <li>Click <strong>Create a new filter</strong>.</li>
+        <li>Enter the condition — for example, <em>to:hello@northline.com</em>.</li>
+        <li>Click <strong>Create filter</strong>.</li>
+        <li>Tick <strong>Send canned response</strong> and pick your template.</li>
+        <li>Click <strong>Create filter</strong>.</li>
+      </ol>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">Test small, never guess</p>
+        <p>
+          An auto-reply goes to everyone who matches — including spam and automated notifications.
+          Test the condition on a small match first. Never set an auto-reply on an address that
+          receives newsletters or system alerts. One badly built filter can send hundreds of replies
+          you cannot take back.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> Signatures — the block at the bottom</h2>
+      <p>
+        A <strong>signature</strong> is the block added to the bottom of an email — usually name,
+        job title, and contact details. When you are working in a client's inbox, the signature is
+        theirs. Yours never appears on an email you send on their behalf.
+      </p>
+
+      <h3>Create one</h3>
+      <ol class="task-list">
+        <li>Settings → See all settings → <strong>General</strong>.</li>
+        <li>Scroll to <strong>Signature</strong>.</li>
+        <li>Click <strong>Create new</strong> and give it a name — for example "Full" or "Short reply."</li>
+        <li>Type it in the box. Images and text styling are allowed.</li>
+        <li>Scroll to the bottom and click <strong>Save Changes</strong>.</li>
+      </ol>
+
+      <h3>Have more than one</h3>
+      <p>
+        You can save several signatures per account. A common setup: a full signature for new emails,
+        a short one for replies. Under <strong>Signature defaults</strong>, set which one is used for
+        new emails and which for replies.
+      </p>
+
+      <h3>Use a different one for a single email</h3>
+      <p>
+        While writing, click the <strong>pen icon</strong> at the bottom of the compose window and
+        pick a different signature. That change applies to that one email only. The default stays the
+        same for future emails.
+      </p>
+
+      <div class="callout">
+        <p class="callout-label">Worked example — a clean client signature</p>
+        <p><strong>Sarah Chen</strong><br>
+        Founder, Northline Studio<br>
+        sarah@northlinestudio.com · +1 555 0100<br>
+        northlinestudio.com</p>
+        <p class="small-note">Four lines, all the information, nothing extra. No quotes, no oversized logo, no colors that were not already there.</p>
+      </div>
+
+      <h3>Limits that matter</h3>
+      <ul class="plain-list">
+        <li><strong>10,000 characters maximum</strong>, and images count toward it. If you get an error, resize the image.</li>
+        <li><strong>Phone app shows the default only.</strong> You cannot switch signatures in the mobile app — the desktop setting is what appears.</li>
+        <li><strong>Per-address signatures.</strong> If the client sends from more than one address, use the drop-down above the signature box to set a signature for each.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">09</span> Best practices</h2>
+      <ul class="plain-list">
+        <li><strong>Keep the library small.</strong> Five to ten templates that cover the real repeat mail. Forty is harder to use than writing from scratch.</li>
+        <li><strong>Name templates as if the name were a subject line.</strong> Because it becomes one.</li>
+        <li><strong>Delete the signature before saving a template.</strong> Otherwise it duplicates on every insert.</li>
+        <li><strong>Personalize before sending.</strong> Replace the name, the date, the specific detail. A template that reads like a template defeats the purpose.</li>
+        <li><strong>Update templates when the client changes.</strong> A template with an old price or old policy is worse than no template.</li>
+        <li><strong>Set signature defaults on purpose.</strong> Do not leave the Gmail default in place without checking what it does.</li>
+      </ul>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>A template saves you from typing the same thing twice. A signature makes sure every email ends the way the client would end it. Neither replaces judgment — they just give you time to use it.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">10</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. You save a template called "Follow-up" and insert it into an email. What appears in the subject line, and why does it matter?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>"Follow-up."</strong> The template name becomes the subject. It matters because a subject like "Template 3" would land in the client's sent folder — so name every template as if you were happy to send that subject.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. You insert a template and the email shows two signatures stacked. What went wrong, and how do you fix it for next time?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>You saved the template with a signature still in the draft.</strong> When inserted, Gmail adds the current signature on top of the saved one. Delete the signature from the draft before saving any template. Overwrite the existing template to fix it.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. A client asks for a template that automatically personalizes each recipient's first name. What do you tell them?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Gmail's built-in templates cannot do that.</strong> No merge variables. You would either type the name in each time, or use a third-party tool like Mailmeteor or Yet Another Mail Merge, or use Google Workspace mail merge through Sheets. For a single client with low volume, typing the name is faster than setting up a tool.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. It is 9pm and a client messages you on your phone asking for the acknowledgement reply. You have a template for it but only on your computer. What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Two choices.</strong> Type the acknowledgement from memory — you know it well enough — or reply in the morning with an apology. Do not force a template. The value of a template is speed when you have access to it, not a rule you follow when you do not.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. You set up a filter with Send canned response on the client's main inbox. Why is that a bad idea?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Everyone who emails the main inbox gets an automatic reply — including spam, newsletters, and system alerts.</strong> You can send hundreds of replies before anyone notices. Auto-replies only belong on narrow conditions, like a dedicated contact-form address, and should always be tested on a small match first.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. What is the difference between the default signature and the one you pick from the pen icon?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The default applies to every new email or reply, depending on the setting.</strong> The pen icon lets you swap to a different saved signature for that one email only. The default stays the same for the next email.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. You notice you have typed the same "thanks, will reply tomorrow" message six times this week. What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Turn that message into a template.</strong> Open Compose, type it once, delete the signature, save it as "Reply by tomorrow." Next time, insert it in two clicks and personalize. That is exactly what templates are for — the messages you find yourself retyping.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">11</span> Glossary — only the terms from this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Template</dt>
+          <dd>A pre-written email you save and insert into a new message.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Canned response</dt>
+          <dd>The older name for a Gmail template. Same feature.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Merge variable</dt>
+          <dd>A placeholder like {{first_name}} that fills in automatically. Gmail templates do not support these.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Send canned response</dt>
+          <dd>A filter action that fires a template automatically when a specific email arrives.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Signature</dt>
+          <dd>The block at the bottom of an email with the sender's name, title, and contact details.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Overwrite template</dt>
+          <dd>Save an edited version over an existing template.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">12</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You are looking for the screen where someone enables Templates, saves one, inserts one, and sets a signature.</p>
+      <ul class="plain-list">
+        <li><strong>"Gmail templates enable create insert tutorial"</strong> — watch Settings → Advanced → Enable, then Compose → three-dot → Templates → Save draft as template.</li>
+        <li><strong>"Gmail canned responses tutorial"</strong> — the older name still brings up useful videos. Look for the two-click insert.</li>
+        <li><strong>"Gmail signature multiple signatures default"</strong> — watch someone create a full signature and a short one, set the defaults for new mail versus replies, and swap signatures with the pen icon.</li>
+        <li><strong>"Gmail filter send canned response"</strong> — the filter builder with the Send canned response action. This is the advanced move from section 07.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day6.html">← Day 6: Search and Inbox Zero</a>
+      <a class="nav-btn nav-next" href="day8.html">Day 8: Calendar, Tasks, and Drive →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 7 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day7.js"></script>
+</body>
+</html>

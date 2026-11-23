@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 9 — Outlook Interface, Accounts, and Settings | Email Management Training</title>
+  <link rel="stylesheet" href="day9.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 37.5%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 9 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 3 · Outlook</p>
+    <h1>Outlook interface, accounts, and settings</h1>
+    <p class="lede">
+      Outlook looks like Gmail's cousin until you try to change a setting and discover the menu is
+      somewhere else entirely. That is the first thing that trips up a VA moving from one platform to
+      the other. This lesson maps the Outlook screen, explains the two versions you might be handed,
+      and walks through the settings that matter before you touch a client's inbox.
+    </p>
+
+    <section>
+      <h2><span class="num">01</span> First, find out which Outlook you are using</h2>
+      <p>
+        Microsoft currently runs two versions of Outlook for Windows at the same time: <strong>classic
+        Outlook</strong> and <strong>new Outlook</strong>. They look different, their settings live in
+        different places, and some features exist in one but not the other. Before you learn anything
+        else, know which one is on your screen.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Classic Outlook</div>
+          <div>New Outlook</div>
+        </div>
+        <div class="compare-row">
+          <div>Settings live under <strong>File → Options</strong>, or <strong>File → Account
+          Settings</strong>.</div>
+          <div>Settings live behind a <strong>gear icon</strong> at the top of the window, or
+          <strong>View → View settings</strong>.</div>
+        </div>
+        <div class="compare-row">
+          <div>Has a <strong>Send/Receive</strong> tab on the ribbon and a manual "Check for new
+          messages" button.</div>
+          <div>No Send/Receive tab. Mail syncs automatically.</div>
+        </div>
+        <div class="compare-row">
+          <div>Has a <strong>Help</strong> tab and a classic ribbon across the top.</div>
+          <div>Has a slimmer, simplified ribbon. Some builds show a <strong>Settings</strong> label on
+          the ribbon itself.</div>
+        </div>
+        <div class="compare-row">
+          <div>Supports <strong>PST files</strong> and multiple mail profiles.</div>
+          <div>PST support is being added in phases (announced for 2026). Multiple profiles not yet
+          supported.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        The quick test from Microsoft itself: look for a <strong>Settings</strong> option on the
+        ribbon. If it's there, you're in new Outlook. If it isn't, you're in classic.
+      </p>
+
+      <p>
+        A client can hand you either one. They can also switch mid-engagement, because Microsoft is
+        gradually pushing users from classic to new. Learn both, and know which one you're looking at
+        before you start giving instructions.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> The screen, part by part</h2>
+      <p>
+        When you open Outlook on a computer, you see five areas. They are arranged differently from
+        Gmail, but they do the same jobs.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Area</div>
+          <div>What it is</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Navigation bar</strong></div>
+          <div>The narrow strip down the far left. Its icons switch you between <strong>Mail</strong>,
+          <strong>Calendar</strong>, <strong>People</strong> (contacts), <strong>Tasks</strong>, and in
+          some versions <strong>To Do</strong>. This is how you move between the modules of Outlook
+          without opening a new window.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Folder pane</strong></div>
+          <div>The column next to the navigation bar. Lists every folder in the mailbox: Inbox, Drafts,
+          Sent Items, Deleted Items, Junk Email, plus any folders you or the client created. Click a
+          folder to see its contents in the message list.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Message list</strong></div>
+          <div>The middle column. Shows every email in the selected folder. Sender, subject, date, and
+          a preview of the first line.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Reading pane</strong></div>
+          <div>The right-hand column (or the bottom, depending on your layout). Shows the selected email
+          without opening a separate window. You can change where it sits — Day 4 covered the Gmail
+          equivalent.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ribbon</strong></div>
+          <div>The row of tabs across the top: File, Home, Send/Receive, Folder, View, Help. Each tab
+          shows a different set of buttons. The Home tab changes depending on whether you are in Mail,
+          Calendar, or People.</div>
+        </div>
+      </div>
+
+      <h3>What the ribbon tabs actually do</h3>
+      <ul class="plain-list">
+        <li><strong>File</strong> — account settings, options, automatic replies, print. The backstage area.</li>
+        <li><strong>Home</strong> — the everyday buttons: New Email, Reply, Reply All, Forward, Delete, Archive, Move, Rules, Junk. Changes depending on which module you are in.</li>
+        <li><strong>Send/Receive</strong> — manual "check for mail" and sync settings. Classic Outlook only; new Outlook syncs automatically.</li>
+        <li><strong>Folder</strong> — create a new folder, rename, move, delete, mark all as read.</li>
+        <li><strong>View</strong> — change layout, reading pane position, conversation view, sort order, and which columns appear.</li>
+        <li><strong>Help</strong> — training, contact support, "What's New."</li>
+      </ul>
+
+      <p class="small-note">
+        In new Outlook, the ribbon is simplified and some of these tabs collapse into a single row of
+        icons. The functions are still there — you just find them in slightly different places. The
+        <strong>View → View settings</strong> path is the fastest way to reach most display options.
+      </p>
+
+      <h3>The Quick Access Toolbar</h3>
+      <p>
+        The tiny row of icons just above or below the ribbon. By default it holds Save, Undo, and Redo.
+        You can add any command to it by right-clicking a button on the ribbon and choosing <strong>Add
+        to Quick Access Toolbar</strong>. For a VA working at speed, adding Archive, Move, and Mark as
+        Read saves real clicks over a day.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> Accounts — adding one and knowing which one is which</h2>
+      <p>
+        Outlook can hold several email accounts at once: a work or school account, a personal
+        Microsoft account, a Gmail account, an iCloud account, or a manual IMAP/POP mailbox. A VA
+        usually manages at least two — their own and the client's.
+      </p>
+
+      <h3>How to add an account</h3>
+      <p><strong>Classic Outlook:</strong> File → <strong>Add Account</strong>. Type the email address, follow the sign-in prompts.</p>
+      <p><strong>New Outlook:</strong> Settings (gear icon) → <strong>Accounts</strong> → <strong>Your accounts</strong> → <strong>Add Account</strong>. Type the email address, follow the sign-in prompts.</p>
+      <p>
+        Some providers — Gmail, Yahoo, iCloud — may ask for a browser sign-in, a two-step verification
+        code, or an app-specific password before Outlook can connect. If a manual IMAP or POP mailbox
+        will not add, the server settings are usually wrong, or the account requires an app password.
+      </p>
+
+      <h3>Setting the primary account</h3>
+      <p>
+        The <strong>primary account</strong> is the one Outlook opens first and the one that appears by
+        default when you compose a new email. If you have added the client's inbox and your own, check
+        which one is primary <em>before</em> you send anything.
+      </p>
+      <ul class="plain-list">
+        <li><strong>New Outlook:</strong> Settings → Accounts → Your accounts → find the account → <strong>Manage</strong> → <strong>Set as primary account</strong>.</li>
+        <li><strong>Classic Outlook:</strong> File → Account Settings → Account Settings → select the account → <strong>Set as Default</strong>.</li>
+      </ul>
+
+      <p class="small-note">
+        The worst mistake in this job is sending from the wrong account. A different profile photo or
+        theme per account — Day 4 covered this for Gmail, and Outlook has the same option — makes it
+        hard to make that mistake.
+      </p>
+
+      <h3>Where account settings live in each version</h3>
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>What you want</div>
+          <div>Where to find it</div>
+        </div>
+        <div class="compare-row">
+          <div>Add or remove an account</div>
+          <div>Classic: File → Add Account / Account Settings. New: Settings → Accounts → Your accounts.</div>
+        </div>
+        <div class="compare-row">
+          <div>Set the primary account</div>
+          <div>Classic: File → Account Settings → Set as Default. New: Settings → Accounts → Your accounts → Manage → Set as primary.</div>
+        </div>
+        <div class="compare-row">
+          <div>Change the server settings for a manual mailbox</div>
+          <div>Classic only: File → Account Settings → select account → Change → More Settings. New Outlook handles this through the add-account flow.</div>
+        </div>
+        <div class="compare-row">
+          <div>Signatures</div>
+          <div>Classic: File → Options → Mail → Signatures. New: Settings → Accounts → Signatures.</div>
+        </div>
+        <div class="compare-row">
+          <div>Automatic replies (out of office)</div>
+          <div>Classic: File → Automatic Replies. New: Settings → Accounts → Automatic Replies.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> The settings that actually matter</h2>
+      <p>
+        Outlook has dozens of settings. A VA does not need all of them. These are the ones that change
+        how the inbox works day to day.
+      </p>
+
+      <h3>Focused Inbox</h3>
+      <p>
+        <strong>Focused Inbox</strong> splits your inbox into two tabs: <strong>Focused</strong> and
+        <strong>Other</strong>. Microsoft's algorithm looks at who you interact with and what kind of
+        email it is, then sends the important stuff to Focused and the newsletters, automated
+        notifications, and bulk mail to Other.
+      </p>
+      <p>
+        For a VA, Focused Inbox is useful but not perfect. It can put a real client email in Other
+        because the client hasn't written to that address before. Check both tabs during triage, and
+        move anything that landed in the wrong place — Outlook learns from the move.
+      </p>
+      <p>
+        <strong>Where:</strong> New Outlook → Settings → Mail → Layout → Focused Inbox. Classic →
+        View tab → <strong>Show Focused Inbox</strong>. Click the three-dot menu on any email → <strong>Move
+        to Focused</strong> or <strong>Move to Other</strong> to correct it.
+      </p>
+
+      <h3>Conversation view</h3>
+      <p>
+        <strong>Conversation view</strong> groups every reply on the same subject into one thread,
+        instead of showing each reply as a separate row. In modern Outlook it is on by default. When a
+        conversation has more than one message, a small triangle icon appears next to it. Click the
+        triangle to expand the thread.
+      </p>
+      <p>
+        <strong>Where:</strong> Classic → View tab → <strong>Show as Conversations</strong>. New
+        Outlook → Settings → Mail → Layout → <strong>Message organization</strong> → choose
+        <strong>Show email grouped by conversation</strong>.
+      </p>
+      <p class="small-note">
+        If a client prefers separate messages, turn it off. If they work in long threads with vendors
+        and clients, leave it on — you see the whole history in one place instead of hunting for the
+        latest reply.
+      </p>
+
+      <h3>Reading pane</h3>
+      <p>
+        The <strong>reading pane</strong> is the preview panel that shows the selected email without
+        opening a separate window. You can place it on the right, at the bottom, or turn it off.
+      </p>
+      <p>
+        <strong>Where:</strong> Classic → View tab → <strong>Reading Pane</strong> → Right / Bottom /
+        Off. New Outlook → Settings → Mail → Layout → <strong>Reading pane</strong>.
+      </p>
+      <p class="small-note">
+        Right is the standard for most VAs. Bottom is useful on a wide monitor. Off is for people who
+        prefer to open each email fully and close it — a valid style, just slower for triage.
+      </p>
+
+      <h3>Signatures</h3>
+      <p>
+        The <strong>signature</strong> is the block at the bottom of an email with the sender's name,
+        job title, and contact details. When you work in a client's inbox, it is the client's
+        signature, not yours.
+      </p>
+      <p><strong>Classic:</strong> File → Options → Mail → <strong>Signatures</strong>.</p>
+      <p><strong>New Outlook:</strong> Settings → Accounts → <strong>Signatures</strong>.</p>
+      <p>
+        You can create more than one — for example a full one for new emails and a short one for
+        replies — and set which one is the default for each.
+      </p>
+
+      <h3>Automatic replies (out of office)</h3>
+      <p>
+        <strong>Automatic replies</strong> are the Outlook version of Gmail's vacation responder: an
+        automatic email sent to anyone who writes while the client is away. You set a start date, an
+        end date, and a message.
+      </p>
+      <p><strong>Classic:</strong> File → <strong>Automatic Replies</strong>.</p>
+      <p><strong>New Outlook:</strong> Settings → Accounts → <strong>Automatic Replies</strong>.</p>
+      <p class="small-note">
+        There is usually a separate message for people inside the organisation and people outside it.
+        Write both, or the client's external contacts get an internal-sounding reply. Turn it off the
+        day the client returns.
+      </p>
+
+      <h3>Rules</h3>
+      <p>
+        <strong>Rules</strong> are Outlook's version of Gmail filters: automatic "if this, then that"
+        actions. Day 10 covers them in full. For now, know that they live under Settings → Mail →
+        <strong>Rules</strong> (new Outlook) or Home tab → <strong>Rules</strong> (classic).
+      </p>
+
+      <h3>Junk email</h3>
+      <p>
+        <strong>Junk email</strong> is Outlook's spam filter. It catches obvious spam automatically and
+        lets you block or allow specific senders.
+      </p>
+      <p><strong>Classic:</strong> Home tab → <strong>Junk</strong> → Junk E-mail Options.</p>
+      <p><strong>New Outlook:</strong> Settings → Mail → <strong>Junk email</strong>.</p>
+      <p class="small-note">
+        If a client says "I keep missing emails from this person," check the Junk folder and the blocked
+        senders list before anything else. That is where the missing mail is.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> Keyboard shortcuts that save real time</h2>
+      <p>
+        Outlook shortcuts are different from Gmail's. These are the ones a VA uses every day. They work
+        in both classic and new Outlook unless noted.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Shortcut</div>
+          <div>What it does</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + 1</strong></div>
+          <div>Switch to Mail.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + 2</strong></div>
+          <div>Switch to Calendar.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + 3</strong></div>
+          <div>Switch to People (contacts).</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + 4</strong></div>
+          <div>Switch to Tasks.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + N</strong></div>
+          <div>New message, or new calendar event if you are in Calendar.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + R</strong></div>
+          <div>Reply.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + Shift + R</strong></div>
+          <div>Reply All.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + F</strong></div>
+          <div>Forward.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + Enter</strong></div>
+          <div>Send the email you are writing.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + Q</strong></div>
+          <div>Mark as read.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + U</strong></div>
+          <div>Mark as unread.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Delete</strong></div>
+          <div>Delete the selected message.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Ctrl + Shift + M</strong></div>
+          <div>New message (alternate shortcut — useful if Ctrl+N is taken by another app).</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>?</strong> (question mark)</div>
+          <div>Open the full shortcut list inside new Outlook. Use this any time you forget one.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        Some shortcuts depend on your keyboard layout and the Outlook version. If a key clash stops one
+        from working, press <strong>?</strong> inside new Outlook, or <strong>F1</strong> in classic, to
+        see the exact list for your account.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> Recommended settings for a VA — the checklist</h2>
+      <p>Before you touch a client's inbox, set these on the account you will be working in.</p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Setting</div>
+          <div>What to choose</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Primary account</strong></div>
+          <div>The client's account, not yours — if you are managing their inbox all day. Your own account can stay secondary.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Focused Inbox</strong></div>
+          <div>On. Check both tabs during triage. Move emails that land in the wrong tab so it learns.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Conversation view</strong></div>
+          <div>On, unless the client asks otherwise.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Reading pane</strong></div>
+          <div>Right, or Off if you prefer to open each email fully.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Signature</strong></div>
+          <div>The client's, not yours. A full one for new mail, a short one for replies if they want one.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Automatic replies</strong></div>
+          <div>Off, unless the client is away. If you turn it on, write both the inside and outside versions.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Quick Access Toolbar</strong></div>
+          <div>Add Archive, Move, and Mark as Read. Saves real clicks over a day.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Keyboard shortcuts</strong></div>
+          <div>Learn the ten from section 05. They are the fastest way to move through an inbox.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Profile photo / theme</strong></div>
+          <div>Different per account, so you never send from the wrong one.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Junk email</strong></div>
+          <div>Check the Junk folder and the blocked senders list before telling a client "the email never arrived."</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>Classic and new Outlook are two different apps with the same name. Know which one you're in before you give a client instructions, and set the primary account before you send anything.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">07</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. You open the client's Outlook and see a gear icon at the top of the window, with no File → Options path. Which version are you using, and where do signatures live?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>New Outlook.</strong> The gear icon at the top is the giveaway. Signatures live at Settings → Accounts → Signatures, not under File → Options.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. You add the client's inbox to your Outlook. Two days later you send an email and realize it went out from your own address, not the client's. What setting did you miss?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The primary account.</strong> Outlook defaults to the primary account when you compose. If the client's account was added but not set as primary, your own address is what goes out. Fix it in Settings → Accounts → Your accounts → Manage → Set as primary (new Outlook) or File → Account Settings → Set as Default (classic).</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. A client says "I keep missing emails from my accountant." Where do you look first, and why?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The Junk Email folder and the blocked senders list.</strong> If the accountant's address was ever marked as junk or blocked, every email from them goes straight there — not to the inbox, not even to the Other tab in Focused Inbox. Check both before doing anything else.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. The client's inbox is split into Focused and Other. A real client email lands in Other. What do you do, and why does it matter?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Move it to Focused.</strong> Right-click the email → Move to Focused. Outlook learns from the correction, so the next email from that sender goes to Focused automatically. If you just ignore it, the client keeps missing real emails.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. A client is away for two weeks. You turn on Automatic Replies. What is the thing most VAs forget?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The outside-organisation message.</strong> Outlook has two separate automatic replies — one for people inside the client's organisation, one for people outside it. If you only write the inside one, external contacts get a blank or internal-sounding reply. Write both, and turn the whole thing off the day the client returns.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. You are in Mail and want to check the client's calendar without opening a new window. What do you press?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Ctrl + 2.</strong> That switches to the Calendar module inside the same window. Ctrl + 1 goes back to Mail. The navigation bar on the far left does the same thing with a click.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. A client's inbox is showing every reply to every thread as a separate row. They want the whole conversation in one place. What setting do you change?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Conversation view.</strong> Classic: View tab → Show as Conversations. New Outlook: Settings → Mail → Layout → Message organization → Show email grouped by conversation. Once it is on, a small triangle appears next to threads with more than one message.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">8. What is the fastest way to find out whether you are in classic Outlook or new Outlook, without clicking through menus?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Look for a Settings option on the ribbon.</strong> Microsoft's own test: if Settings is on the ribbon, you are in new Outlook. If it is not, you are in classic and the settings live under File → Options.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> Glossary — every term used in this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Classic Outlook</dt>
+          <dd>The older Outlook for Windows. Settings live under File → Options and File → Account Settings.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>New Outlook</dt>
+          <dd>The newer Outlook for Windows. Settings live behind a gear icon or View → View settings.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Navigation bar</dt>
+          <dd>The narrow strip on the far left that switches between Mail, Calendar, People, and Tasks.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Folder pane</dt>
+          <dd>The column listing every folder in the mailbox.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Message list</dt>
+          <dd>The middle column showing every email in the selected folder.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Reading pane</dt>
+          <dd>The preview panel that shows the selected email without opening a new window.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Ribbon</dt>
+          <dd>The row of tabs across the top: File, Home, Send/Receive, Folder, View, Help.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Quick Access Toolbar</dt>
+          <dd>The small row of icons above or below the ribbon for commands you use most.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Primary account</dt>
+          <dd>The account Outlook opens first and uses by default when you compose a new email.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Focused Inbox</dt>
+          <dd>A setting that splits the inbox into Focused and Other tabs.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Conversation view</dt>
+          <dd>A setting that groups all replies on the same subject into one thread.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Automatic replies</dt>
+          <dd>Outlook's out-of-office message. Has a separate version for inside and outside the organisation.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Rules</dt>
+          <dd>Outlook's version of automatic filters. Covered in full on Day 10.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Junk email</dt>
+          <dd>Outlook's spam filter and blocked senders list.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">09</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You are looking for the screen where someone opens Settings and changes the thing being explained.</p>
+      <ul class="plain-list">
+        <li><strong>"new Outlook vs classic Outlook difference"</strong> — watch someone open both side by side so you can see the ribbon and settings differences clearly.</li>
+        <li><strong>"Outlook Focused Inbox tutorial"</strong> — watch the split, and how to move an email from Other to Focused.</li>
+        <li><strong>"Outlook conversation view turn on off"</strong> — watch the View tab (classic) or Settings → Mail → Layout (new) and the triangle icon appear.</li>
+        <li><strong>"Outlook add account set as primary"</strong> — watch the account flow, and how the primary account decides which address sends by default.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day8.html">← Day 8: Calendar, Tasks, and Drive</a>
+      <a class="nav-btn nav-next" href="day10.html">Day 10: Folders, categories, and rules →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 9 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day9.js"></script>
+</body>
+</html>

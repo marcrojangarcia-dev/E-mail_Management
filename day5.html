@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 5 — Labels, Filters, and Triage | Email Management Training</title>
+  <link rel="stylesheet" href="day5.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 20.83%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 5 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 2 · Gmail</p>
+    <h1>Labels, filters, and triage</h1>
+    <p class="lede">
+      You open the client's inbox. There are 60 emails. One of them is a contract that needs a signature
+      by Friday. If you have no system, that contract sits in the same list as 59 newsletters and
+      notifications, and you find it by scrolling. Labels put it where you can see it. Filters put it
+      there automatically. Triage is the decision you make about every email before you answer any of
+      them.
+    </p>
+
+    <section>
+      <h2><span class="num">01</span> Labels are stickers, not folders</h2>
+      <p>
+        In most email apps, a message lives in one folder. Move it to "Invoices" and it leaves the inbox.
+        In Gmail, a <strong>label</strong> is more like a sticker. You can put as many stickers on an
+        email as you want. One email can carry "Client — Northline" <em>and</em> "To reply"
+        <em>and</em> "Urgent" all at the same time.
+      </p>
+      <p>
+        That's not a small difference. You don't have to decide where an email <em>goes</em>. You decide
+        what it <em>is</em>, and you tag it with every label that applies.
+      </p>
+
+      <h3>How to create one</h3>
+      <ol class="task-list">
+        <li>On the left sidebar, scroll down to <strong>Labels</strong>. If you don't see it, click <strong>More</strong> at the bottom of the sidebar to expand it.</li>
+        <li>Click the <strong>plus icon (+)</strong> next to Labels.</li>
+        <li>Type a name.</li>
+        <li>If you want it inside another label, tick <strong>Nest label under</strong> and choose the parent. That creates a <strong>nested label</strong> — a label inside a label, like a folder inside a folder.</li>
+        <li>Click <strong>Create</strong>.</li>
+      </ol>
+
+      <h3>How to put a label on an email</h3>
+      <p>Creating a label doesn't put it on anything. You do that separately. Three ways, depending on how many emails you're handling.</p>
+
+      <p><strong>One email.</strong> Open it, then click the <strong>Label icon</strong> in the toolbar at the top (it looks like a price tag). A list of your labels appears. Tick the one you want. The label applies instantly — there's no Save button. Close the tick list when you're done.</p>
+
+      <p><strong>Many emails at once.</strong> In the message list, tick the <strong>checkbox</strong> on the left of each email you want. A toolbar appears at the top of the list. Click the <strong>Label icon</strong>, pick the label, and it applies to every selected email at once. This is how you triage 60 emails in three minutes instead of twenty.</p>
+
+      <p><strong>Drag and drop.</strong> Click and hold an email in the message list, drag it onto a label name in the left sidebar, and release. The label applies to that email.</p>
+
+      <p><strong>To take a label off.</strong> Open the email, click the Label icon, untick the label. Or in the message list, tick the checkbox, click the Label icon, untick.</p>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">Label vs. Move to — the difference that confuses everyone</p>
+        <p>The <strong>Label icon</strong> adds the label and <em>keeps the email in the inbox</em>. The <strong>Move to</strong> icon (right next to it) adds the label and <em>archives the email</em> — it leaves the inbox but stays under the label. Same result when you open the label later. Different result in the inbox right now. If an email vanishes from the inbox after you labeled it, you clicked Move to.</p>
+      </div>
+
+      <h3>How to view everything under a label</h3>
+      <p>
+        Click the label name in the left sidebar. The message list on the right now shows only emails
+        that carry that label. Click the small arrow next to a parent label to expand its nested labels.
+        Click <strong>Inbox</strong> to go back to the inbox.
+      </p>
+
+      <h3>When you get it wrong</h3>
+      <ul class="plain-list">
+        <li><strong>Wrong label on an email?</strong> Open the email, click the Label icon, untick it.</li>
+        <li><strong>Typo in a label name?</strong> Hover over the label in the left sidebar, click the three-dot menu → <strong>Edit</strong>. Renaming a label updates every email that carries it.</li>
+        <li><strong>Created a label you don't need?</strong> Same menu → <strong>Remove</strong>. The emails lose that label; nothing else changes.</li>
+        <li><strong>Bulk action went wrong?</strong> Press <strong>z</strong> immediately after. Gmail's undo reverses the last action — archive, delete, or label.</li>
+      </ul>
+
+      <p class="small-note">
+        Labels can be colour-coded. Hover over one and click the three-dot menu → <strong>Label
+        colour</strong>. Colour isn't decoration — it's a signal. Use it consistently and your eye
+        catches the important ones before you read a word.
+      </p>
+
+      <div class="callout">
+        <p class="callout-label">A simple label setup for one client</p>
+        <p><strong>Layer 1 — who it belongs to:</strong> one label per client. Example: <strong>Client — Northline</strong>, colour blue.</p>
+        <p><strong>Layer 2 — what happens next:</strong> four <strong>action labels</strong> — labels that describe what needs to happen next rather than where the email lives. Same four for every client:</p>
+        <p>• <strong>To reply</strong> (red) — you owe someone a reply. This is the most active label. Work through it first.<br>
+        • <strong>Waiting on client</strong> (yellow) — you've asked the <em>client</em> for something and you're waiting on <em>them</em>. Approval, a decision, information only they can provide.<br>
+        • <strong>Sent, tracking response</strong> (green) — you've sent something to an <em>outside party</em> — a vendor, a customer, another company — and you're watching for their reply. Not the same as "Waiting on client."<br>
+        • <strong>Done</strong> (grey) — the email is finished. Archive it.</p>
+        <p class="small-note">Every email in that client's inbox gets exactly one of the four action labels. When its state changes, you swap the label. Nothing sits in the inbox without a state.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Filters — the rule that runs while you sleep</h2>
+      <p>
+        A <strong>filter</strong> has two parts: a <strong>condition</strong> (what the email has to
+        match) and an <strong>action</strong> (what Gmail does when it matches). It's a rule Gmail runs
+        on its own, without you clicking anything.
+      </p>
+      <p>
+        Filters only run on <strong>incoming</strong> mail. They don't touch mail already in the inbox
+        unless you tick the box that says "Also apply filter to matching conversations."
+      </p>
+
+      <h3>The four actions you'll use most</h3>
+      <ul class="plain-list">
+        <li><strong>Apply the label</strong> — adds a label. The most common action.</li>
+        <li><strong>Skip the Inbox (Archive it)</strong> — the email never appears in the inbox. It lands straight under its label. Nothing is deleted. It stays searchable.</li>
+        <li><strong>Mark as read</strong> — the email arrives already marked as read. Good for newsletters.</li>
+        <li><strong>Star it</strong> — adds a star automatically. Good for important senders.</li>
+      </ul>
+
+      <p class="small-note">
+        <strong>Apply the label + Skip the Inbox</strong> together is the standard combination for
+        newsletters, receipts, and automated notifications. The email leaves the inbox but stays under
+        its label. Nothing is lost.
+      </p>
+
+      <h3>How to create a filter — step by step</h3>
+      <p>
+        The filter builder has two screens. On the first screen you tell Gmail <em>which emails to
+        catch</em>. On the second screen you tell Gmail <em>what to do</em> with them. You click
+        <strong>Create filter</strong> at the end of each screen — that's why you'll click the same
+        button twice.
+      </p>
+      <ol class="task-list">
+        <li>Click the <strong>Show search options</strong> icon in the search bar (it looks like small sliders), <em>or</em> open an email, click the three-dot <strong>More</strong> menu, and choose <strong>Filter messages like these</strong>.</li>
+        <li><strong>Screen 1 — the condition.</strong> A box opens with fields: From, To, Subject, Has the words, Doesn't have, Size, Date, Search, Has attachment, Don't include chats. Fill in <em>one</em> field for a simple filter. Leave the rest blank.</li>
+        <li>Press <strong>Search</strong> to preview what matches. If the preview shows the wrong mail, tighten the condition before saving.</li>
+        <li>Click <strong>Create filter</strong> to move to screen 2.</li>
+        <li><strong>Screen 2 — the action.</strong> A list of checkboxes appears: Skip the Inbox, Mark as read, Star it, Apply the label, Forward it, Delete it, Never send it to Spam, Always mark it as important, Never mark it as important, Categorize as.</li>
+        <li>Tick the actions you want. At minimum, tick <strong>Apply the label</strong> and choose your label from the drop-down.</li>
+        <li>If the mail should leave the inbox, also tick <strong>Skip the Inbox (Archive it)</strong>.</li>
+        <li>If you want this rule to also apply to emails already in the inbox, tick <strong>Also apply filter to matching conversations</strong>.</li>
+        <li>Click <strong>Create filter</strong> again to save.</li>
+      </ol>
+
+      <p class="small-note">
+        To edit or delete a filter later: Settings → See all settings → <strong>Filters and Blocked Addresses</strong>. You'll see every filter listed with edit and delete links.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> Three filters every VA should set up first</h2>
+      <p>These cover most of the manual sorting a beginner does. Each one tells you exactly which field to fill in on screen 1 of the filter builder.</p>
+
+      <h3>Filter 1 — Auto-label every email from a client's domain</h3>
+      <p><strong>Screen 1, the From field:</strong> type <em>northline.com</em>. Leave every other field blank.</p>
+      <p><strong>Screen 2, tick:</strong> Apply the label → <em>Client — Northline</em>. Do <em>not</em> tick Skip the Inbox — you still want to see these in the inbox.</p>
+      <p><strong>Why:</strong> Every thread from that client gets the label automatically. You never sort it by hand again.</p>
+
+      <h3>Filter 2 — Route newsletters out of the inbox</h3>
+      <p>
+        <strong>Screen 1, the From field only takes one address.</strong> If you have more than one
+        newsletter sender, use the <strong>Has the words</strong> field instead and type the senders
+        joined with OR: <em>from:news@site1.com OR from:hello@site2.com</em>. Leave every other field
+        blank.
+      </p>
+      <p><strong>Screen 2, tick:</strong> Apply the label → <em>Newsletters</em>, plus Skip the Inbox (Archive it), plus Mark as read.</p>
+      <p><strong>Why:</strong> Newsletters aren't urgent. They leave the inbox, stay under the label, and arrive already marked as read.</p>
+
+      <h3>Filter 3 — Catch every attachment automatically</h3>
+      <p><strong>Screen 1:</strong> tick the <strong>Has attachment</strong> checkbox at the bottom of the filter box. Leave every other field blank.</p>
+      <p><strong>Screen 2, tick:</strong> Apply the label → <em>Has attachment</em>.</p>
+      <p><strong>Why:</strong> When a client says "find the file I was sent last week," you click one label instead of searching through every email.</p>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">A warning about Delete</p>
+        <p>Never use <strong>Delete it</strong> as a filter action until you've previewed the matches and you're certain the rule is tight. A filter that deletes the wrong mail is the one mistake you can't undo. Label and archive instead — you can always find it later.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> Triage — the decision before the reply</h2>
+      <p>
+        Labels handle <em>where</em> mail goes. Filters handle <em>how it gets there automatically</em>.
+        <strong>Triage</strong> handles <em>what happens next</em> — sorting every email into a decision
+        before you answer any of them. Without triage, labels just become more places for unread mail to
+        pile up.
+      </p>
+      <p>
+        Triage means running every email through the same four decisions the first time you open it.
+        This is the <strong>4D framework</strong> — four choices for every email:
+      </p>
+      <ol class="task-list">
+        <li><strong>Do</strong> — if it takes under two minutes, reply or act right now. Then apply the <strong>Done</strong> label and archive it.</li>
+        <li><strong>Defer</strong> — it needs action, but not right now. Apply <strong>To reply</strong> and move on. Come back to it in your next session.</li>
+        <li><strong>Delegate</strong> — someone else should handle it. Pass it to the client or forward it. Apply <strong>Waiting on client</strong> and archive it.</li>
+        <li><strong>Delete or archive</strong> — spam, noise, newsletters, receipts you don't need. Delete, unsubscribe, or apply a label and archive. Don't leave it in the inbox.</li>
+      </ol>
+
+      <p class="small-note">
+        <strong>Touch it once:</strong> the first time you open an email, make the decision. Don't open it, close it, open it again, and decide three days later. Every extra touch costs time and attention.
+      </p>
+
+      <h3>Try it — five emails, five decisions</h3>
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Email</div>
+          <div>Decision + label</div>
+        </div>
+        <div class="compare-row">
+          <div>"Can we move Tuesday's meeting to Wednesday?"</div>
+          <div><strong>Do.</strong> Check the calendar, reply, apply <strong>Done</strong>, archive.</div>
+        </div>
+        <div class="compare-row">
+          <div>"Refund request from an unhappy customer — details attached."</div>
+          <div><strong>Delegate.</strong> Forward to the client with a short note. Apply <strong>Waiting on client</strong>, archive.</div>
+        </div>
+        <div class="compare-row">
+          <div>"Invoice 1042 attached, due Friday."</div>
+          <div><strong>Archive.</strong> Apply <strong>Done</strong>. No reply needed.</div>
+        </div>
+        <div class="compare-row">
+          <div>"Newsletter: 10 tips for productivity."</div>
+          <div><strong>Delete or archive.</strong> The newsletter filter should already have moved this to <strong>Newsletters</strong>.</div>
+        </div>
+        <div class="compare-row">
+          <div>"Following up on the proposal I sent last week — any thoughts?"</div>
+          <div><strong>Defer.</strong> Apply <strong>To reply</strong>. You'll draft the reply in your next work session.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> The daily rhythm — inbox for sorting, labels for working</h2>
+      <p>
+        The inbox is for <em>sorting</em>, not for working. Once an email has a label, you work from the
+        label, not from the inbox. That's the whole point of the system.
+      </p>
+      <ul class="plain-list">
+        <li><strong>Morning:</strong> triage new mail into the four action labels. Work through <strong>To reply</strong> first — click <strong>To reply</strong> in the left sidebar to see only those emails.</li>
+        <li><strong>Midday:</strong> check <strong>Waiting on client</strong> for anything that should have come back. Send a nudge if needed.</li>
+        <li><strong>End of day:</strong> anything still in <strong>To reply</strong> gets a note to the client so they know it's coming. Then send the daily summary from Day 1.</li>
+      </ul>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>A label tells you what an email is. A filter makes sure it gets that label without you. Triage decides what happens next. All three together mean the inbox never becomes a to-do list again.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">06</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. What's the difference between a label and a folder?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>A folder holds one email in one place. A label can be applied many times to the same email.</strong> One email can have "Client — Northline," "To reply," and "Urgent" all at once. That's why labels are more flexible than folders.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. You want newsletters to leave the inbox but stay findable. Which two filter actions do you combine?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Apply the label + Skip the Inbox (Archive it).</strong> The email leaves the inbox and lands under the label. Nothing is deleted. Adding <strong>Mark as read</strong> is optional but common for newsletters.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. An email takes 90 seconds to answer. What do you do with it?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Do it now.</strong> It's under two minutes. Reply, apply the <strong>Done</strong> label, archive. Do not defer something that takes 90 seconds.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. You create a filter that deletes every email with "invoice" in the subject. What's the danger?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>You might delete a real invoice or a reply about one.</strong> "Invoice" appears in mail you need to keep, not just spam. Never use <strong>Delete it</strong> without previewing the matches first. Label and archive instead, and you can always find it later.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. What does "touch it once" mean in practice?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The first time you open an email, you decide what happens to it and move it.</strong> You don't open it, close it, reopen it, and decide later. One open, one decision, one label.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. You apply a filter to "matching conversations" that already had a label. What happens?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The new label is added to existing emails that match the condition.</strong> If an email already has "Client — Northline" and you create a filter that applies "Has attachment," the email gets both labels. It doesn't lose the first one. If you're not sure, preview the matches before you tick "Also apply to matching conversations."</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. A client asks you to filter "every email from Amazon." You open the filter builder. What do you type, and where?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>In the From field on screen 1, type <em>amazon.com</em>.</strong> That catches every Amazon address — orders@amazon.com, shipping@amazon.com, no-reply@amazon.com — without listing each one. Do not type <em>from:amazon.com</em> in the From field; Gmail would look for an email address literally called "from:amazon.com" and find nothing.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">8. You've sent a proposal to a client's vendor and you're waiting for their reply. Which action label do you use — "Waiting on client" or "Sent, tracking response"?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>"Sent, tracking response."</strong> The reply you're waiting for is from an outside party — the vendor — not from your client. "Waiting on client" is for when <em>the client</em> owes you something: an approval, a decision, information. Two different buckets.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">9. You click the Label icon on an email and the email disappears from the inbox. Which button did you actually click?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Move to, not Label.</strong> The Label icon adds the label and keeps the email in the inbox. Move to adds the label and archives the email at the same time. The email isn't gone — it's under the label. Click the label name in the left sidebar to see it.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">10. You've just labeled forty emails in one bulk action and realize you picked the wrong label. What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Press <em>z</em> immediately.</strong> Gmail's undo reverses the last action — archive, delete, or label. If the undo window has passed, tick the same forty emails again and use the Label icon to untick the wrong label.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> Glossary — every term used in this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Label</dt>
+          <dd>Gmail's version of a folder. One email can have several labels.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Nested label</dt>
+          <dd>A label inside another label, like a folder inside a folder.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Action label</dt>
+          <dd>A label that describes what happens next, like "To reply" or "Waiting on client."</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Filter</dt>
+          <dd>An automatic rule: if an email matches a condition, Gmail does an action to it.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Skip the Inbox</dt>
+          <dd>A filter action that moves an email out of the inbox and into a label without deleting it.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Triage</dt>
+          <dd>Sorting email by what needs to happen before you answer any of it.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>4D framework</dt>
+          <dd>Do, Defer, Delegate, Delete — the four decisions for every email.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Touch it once</dt>
+          <dd>Decide what happens to an email the first time you open it. Don't put it back to sort later.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Move to</dt>
+          <dd>The toolbar button that adds a label and archives the email in one click. Different from the Label button, which leaves the email in the inbox.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You're looking for the screen where someone creates a label, builds a filter, or triages a list.</p>
+      <ul class="plain-list">
+        <li><strong>"Gmail labels tutorial nested labels color"</strong> — watch someone create a parent label and a sub-label, and change the colour.</li>
+        <li><strong>"Gmail filters tutorial skip inbox apply label"</strong> — watch the filter builder, the preview step, and the action checkboxes.</li>
+        <li><strong>"Gmail triage 4D framework"</strong> — watch someone run a list of emails through Do, Defer, Delegate, Delete and apply the labels as they go.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day4.html">← Day 4: Gmail interface</a>
+      <a class="nav-btn nav-next" href="day6.html">Day 6: Search and Inbox Zero →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 5 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day5.js"></script>
+</body>
+</html>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 11 — Advanced Search and Search Folders | Email Management Training</title>
+  <link rel="stylesheet" href="day11.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 45.83%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 11 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 3 · Outlook</p>
+    <h1>Advanced search and search folders</h1>
+    <p class="lede">
+      The client sends you a message: "Find the contract Northline sent me in March." You could
+      scroll through three months of email and hope. Or you could type one command and have it in two
+      seconds. That command is a search operator. Later, you realise you check the same three things
+      every morning: unread mail, flagged mail, and everything from the client's biggest customer.
+      Instead of running the same searches every day, you build a <strong>Search Folder</strong> — a
+      saved, live view that updates itself. This lesson covers both.
+    </p>
+
+    <section>
+      <h2><span class="num">01</span> How Outlook's search actually works</h2>
+      <p>
+        Before you learn the commands, you need to know what Outlook does when you type something
+        into the search box at the top of the window.
+      </p>
+      <ul class="plain-list">
+        <li><strong>It scans everything.</strong> Not just the subject. It checks the From, To, Cc, Subject, and Body fields, and it scans inside common attachment types like Word, PDF, and Excel files.<sup>5</sup></li>
+        <li><strong>It matches the start of words.</strong> This is called <strong>prefix matching</strong>. Searching <em>alex</em> finds <em>Alexandra</em> and <em>Alexander</em>, but not <em>Malexis</em>.<sup>5</sup></li>
+        <li><strong>It ignores capital letters.</strong> <em>update</em>, <em>Update</em>, and <em>UPDATE</em> all return the same results.<sup>5</sup></li>
+        <li><strong>It searches wherever you are.</strong> If you are in the Inbox, it searches the whole mailbox. If you are in a specific folder, it searches only that folder unless you change the scope.<sup>5</sup></li>
+      </ul>
+      <p>
+        You can change the <strong>scope</strong> — the area being searched — using the dropdown to
+        the left of the search box. Classic Outlook offers All mailboxes, Current mailbox, Current
+        folder, Subfolders, or All Outlook items. New Outlook and Outlook on the web offer Current
+        mailbox or a specific folder.<sup>5</sup>
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Search operators — typing commands instead of clicking</h2>
+      <p>
+        A <strong>search operator</strong> (also called <strong>Advanced Query Search</strong>, or
+        AQS) is a short command you type directly into the search box. It tells Outlook to look in a
+        specific field, or to match a specific kind of item.<sup>15</sup> You type the operator,
+        followed by a colon, followed by what you are looking for. For example:
+        <em>from:alex</em>.
+      </p>
+
+      <h3>The operators you will actually use</h3>
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Operator</div>
+          <div>What it finds — with an example</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>from:</strong></div>
+          <div>Mail from a specific name or address.<br><em>from:alex</em> finds anyone whose name or email address includes "Alex."<sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>to:</strong></div>
+          <div>Mail sent to a specific person. Most useful in Sent Items.<br><em>to:david</em><sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>cc:</strong> / <strong>bcc:</strong></div>
+          <div>Mail where someone was copied or blind-copied.<br><em>cc:david@company.com</em><sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>subject:</strong></div>
+          <div>Words in the subject line only.<br><em>subject:invoice</em><sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>body:</strong></div>
+          <div>Words inside the message body only.<br><em>body:"payment terms"</em><sup>11</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>hasattachment:yes</strong></div>
+          <div>Only emails with a file attached.<br><em>hasattachment:yes</em><sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>attachments:</strong></div>
+          <div>An attachment whose file name or contents contain a word.<br><em>attachments:budget</em><sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>received:</strong></div>
+          <div>When the email arrived. Accepts dates, ranges, or relative terms like today or last week.<br><em>received:2/1/2025...2/28/2025</em> for all of February.<sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>read:no</strong> / <strong>read:yes</strong></div>
+          <div>Unread or read mail.<br><em>read:no</em> for unread.<sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>category:</strong></div>
+          <div>Mail carrying a specific category.<br><em>category:green</em><sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>is:flagged</strong></div>
+          <div>Mail you have flagged for follow-up.<br><em>is:flagged</em><sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>" "</strong> (quotation marks)</div>
+          <div>Exact phrase only.<br><em>"quarterly report"</em> finds that phrase in that order. Without quotes, it finds the words anywhere.<sup>15</sup></div>
+        </div>
+        <div class="compare-row">
+          <div><strong>AND</strong>, <strong>OR</strong>, <strong>NOT</strong></div>
+          <div>Combine conditions. Must be in capital letters.<br><em>invoice AND January</em>, <em>from:alex OR from:david</em>, <em>invoice NOT January</em>.<sup>7</sup></div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p class="callout-label">Worked example — a real client request</p>
+        <p><strong>Client says:</strong> "Find the contract Northline sent me in March, the one with the PDF attached."</p>
+        <p><strong>You type:</strong> <em>from:northline subject:contract hasattachment:yes received:3/1/2025...3/31/2025</em></p>
+        <p><strong>What it does:</strong> Looks only at mail from Northline, only where "contract" is in the subject, only with an attachment, and only from March 2025. Four conditions, one line.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> Advanced Find — the search builder for classic Outlook</h2>
+      <p>
+        If you do not want to memorise operators, or you need to combine conditions in a way that is
+        hard to type, classic Outlook has <strong>Advanced Find</strong>: a separate dialog box that
+        builds the search for you.<sup>15</sup>
+      </p>
+      <p><strong>How to open it:</strong> Press <strong>Ctrl + Shift + F</strong>, or click into the search box, then go to <strong>Search Tools → Advanced Find</strong> on the ribbon.<sup>15</sup></p>
+
+      <p>Advanced Find has three tabs:</p>
+      <ul class="plain-list">
+        <li><strong>Messages</strong> — the main tab. Choose which folders to search, type keywords, specify a sender, and choose your role (whether you were the only person on the To line, one of several, or on the Cc line).<sup>15</sup></li>
+        <li><strong>More Choices</strong> — refine further by category, read/unread status, attachments, importance, flagged status, or message size.<sup>15</sup></li>
+        <li><strong>Advanced</strong> — the most flexible tab. Choose any field that exists in Outlook and set your own condition.<sup>15</sup></li>
+      </ul>
+
+      <p class="small-note">
+        Advanced Find is only in classic Outlook. New Outlook and Outlook on the web rely on the
+        search box and the Filters button instead.<sup>5</sup>
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> Search Folders — live views that update themselves</h2>
+      <p>
+        A <strong>Search Folder</strong> is a virtual folder. It does not store emails. It stores a
+        <em>search</em>. Every time you open it, Outlook runs that search and shows you every email
+        that matches — no matter which real folder those emails live in.<sup>8</sup>
+      </p>
+      <p>
+        That is the key difference from a regular folder. A regular folder holds emails. A Search
+        Folder <em>shows</em> them. If you move an email to a different folder, the Search Folder still
+        finds it. If a new email arrives that matches the criteria, it appears in the Search Folder
+        automatically.<sup>3</sup>
+      </p>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">Search Folder vs. Rule — the difference that matters</p>
+        <p><strong>A rule automates an action.</strong> It moves, deletes, categorizes, or forwards an email when it arrives.<sup>8</sup> <strong>A Search Folder provides a view.</strong> It does not move anything. It simply gathers matching emails into one place for you to look at.<sup>3</sup> If you want to <em>change</em> where an email lives, use a rule. If you want to <em>see</em> emails from across the whole mailbox in one list, use a Search Folder.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> How to create a Search Folder</h2>
+
+      <h3>New Outlook and Outlook on the web</h3>
+      <p>
+        Search Folders are only available in new Outlook for Microsoft accounts with a paid Microsoft
+        365 subscription. They do not appear for IMAP or POP accounts.<sup>12</sup>
+      </p>
+      <ol class="task-list">
+        <li>Go to the mailbox where you want the Search Folder.</li>
+        <li>In the folder pane, right-click <strong>Search Folders</strong> (or click the node if you see it).<sup>12</sup></li>
+        <li>Select <strong>Create new search folder</strong>.<sup>12</sup></li>
+        <li>Choose one of the predefined types, or scroll down and select <strong>Create a custom Search Folder</strong>.<sup>12</sup></li>
+        <li>Give it a name, then click <strong>Criteria</strong> to define what it should find.<sup>12</sup></li>
+        <li>Click <strong>OK</strong> to save.</li>
+      </ol>
+
+      <h3>Classic Outlook</h3>
+      <ol class="task-list">
+        <li>In the folder pane, right-click <strong>Search Folders</strong>.<sup>13</sup></li>
+        <li>Select <strong>New Search Folder</strong>.<sup>13</sup></li>
+        <li>Choose a predefined type from the list, or scroll down and choose <strong>Create a custom Search Folder</strong>.<sup>13</sup></li>
+        <li>Click <strong>Choose</strong>, give the folder a name, then click <strong>Criteria</strong> to define the search.<sup>13</sup></li>
+        <li>On the Criteria screen, use the tabs to set your conditions (Messages, More Choices, Advanced).<sup>13</sup></li>
+        <li>Click <strong>Browse</strong> to choose which folders the Search Folder should look inside.<sup>13</sup></li>
+        <li>Click <strong>OK</strong> to save.</li>
+      </ol>
+
+      <p class="small-note">
+        Keyboard shortcut for classic Outlook: <strong>Ctrl + Shift + P</strong> opens the New Search
+        Folder dialog directly.<sup>13</sup>
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> Three Search Folders every VA should set up first</h2>
+
+      <h3>Search Folder 1 — Unread mail across every folder</h3>
+      <p><strong>Criteria:</strong> <em>read:no</em> (or choose the "Unread mail" predefined type).</p>
+      <p><strong>Why:</strong> The Inbox only shows unread mail that is still in the Inbox. If a rule moved something to a folder, or you filed something without reading it, the Inbox will not show it. A Search Folder for all unread mail catches everything, everywhere.<sup>8</sup></p>
+
+      <h3>Search Folder 2 — Everything flagged for follow-up</h3>
+      <p><strong>Criteria:</strong> <em>is:flagged</em> (or the "Mail flagged for follow-up" predefined type).</p>
+      <p><strong>Why:</strong> Flags are scattered across folders. This Search Folder gathers every flagged email into one list so you never miss a follow-up.<sup>8</sup></p>
+
+      <h3>Search Folder 3 — Everything from the client's biggest contact</h3>
+      <p><strong>Criteria:</strong> <em>from:</em> followed by the contact's address, or set the From condition in the Criteria screen.</p>
+      <p><strong>Why:</strong> If the client says "I cannot miss anything from this person," a Search Folder for that address means you see every email from them in one place, regardless of which folder a rule or a manual move sent them to.</p>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">A warning about Search Folder scope</p>
+        <p>When you create a Search Folder, you choose which folders it searches. If you choose only the Inbox, it will only look in the Inbox. If you want it to search the whole mailbox, choose the top-level mailbox folder (usually shown as your email address) in the Browse screen.<sup>13</sup></p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> What to watch out for</h2>
+      <ul class="plain-list">
+        <li><strong>Search Folders in new Outlook are limited.</strong> They only work for Microsoft accounts with a paid Microsoft 365 subscription. If the client is on a free account or an IMAP mailbox, the Search Folders node will not appear.<sup>12</sup></li>
+        <li><strong>Search Folders do not work offline in some configurations.</strong> They rely on the search index. If Outlook is still indexing, results may be incomplete. Let the index finish before you trust the results.</li>
+        <li><strong>Advanced Find is classic only.</strong> If the client is on new Outlook, you cannot use Ctrl+Shift+F. You rely on the search box and the Filters button instead.<sup>5</sup></li>
+        <li><strong>Prefix matching can surprise you.</strong> Searching <em>cat</em> finds <em>category</em> and <em>catalogue</em>, not just <em>cat</em>. Use quotation marks for exact phrases.<sup>5</sup></li>
+      </ul>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>Search operators find one email fast. Search Folders find the same set of emails every day without you typing anything. Together they mean you never scroll through a mailbox again.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">08</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. The client says: "Find the invoice from Bright & Co that arrived last week." Write the search.</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><em>from:brightco subject:invoice received:last week</em></p>
+          <p>That finds mail from Bright & Co, with "invoice" in the subject, received in the last week. Replace <em>brightco</em> with the actual domain if the client uses a different address.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. What is the difference between a Search Folder and a rule?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>A rule automates an action. A Search Folder provides a view.</strong> A rule moves, deletes, or categorizes mail when it arrives. A Search Folder does not move anything. It gathers matching emails from across the mailbox into one list for you to look at.<sup>3</sup><sup>8</sup></p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. You create a Search Folder for unread mail. A new email arrives that matches. Do you need to refresh the folder?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>No.</strong> A Search Folder is a live view. It updates automatically. The new email will appear in the Search Folder as soon as it arrives.<sup>8</sup></p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. You are in new Outlook and cannot find "Search Folders" in the folder pane. What is the likely reason?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The account may not be a paid Microsoft 365 account.</strong> Search Folders in new Outlook are only available for Microsoft accounts with a paid Microsoft 365 subscription. IMAP and POP accounts do not show the Search Folders node.<sup>12</sup></p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. What does <em>subject:invoice NOT January</em> find?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Emails with "invoice" in the subject that do NOT contain "January" anywhere in the message.</strong> The <em>NOT</em> operator excludes anything that matches the word that follows it.<sup>15</sup></p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. You type <em>alex</em> in the search box. Will it find an email from "Malexis"?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>No.</strong> Outlook uses prefix matching. Searching <em>alex</em> finds words that <em>start</em> with "alex" — Alexandra, Alexander, etc. It will not find "Malexis" because the matching text is not at the start of the word.<sup>5</sup></p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. You want a Search Folder that shows every email from a specific client, no matter which folder it is in. What do you need to do differently in the Browse step?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Choose the top-level mailbox folder (usually shown as your email address), not just the Inbox.</strong> If you only tick the Inbox in the Browse screen, the Search Folder will only look inside the Inbox. To search the whole mailbox, select the mailbox root.<sup>13</sup></p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">8. What is the keyboard shortcut to open Advanced Find in classic Outlook?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Ctrl + Shift + F.</strong> That opens the Advanced Find dialog directly.<sup>15</sup></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">09</span> Glossary — every term used in this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Search operator (AQS)</dt>
+          <dd>A short command typed into the search box, like <em>from:</em> or <em>subject:</em>.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Prefix matching</dt>
+          <dd>Outlook matches the start of words. Searching <em>alex</em> finds Alexandra but not Malexis.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Scope</dt>
+          <dd>The area being searched — current folder, current mailbox, or all mailboxes.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Advanced Find</dt>
+          <dd>A search dialog in classic Outlook that builds complex queries with tabs and fields.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Search Folder</dt>
+          <dd>A virtual folder that stores a search, not emails. It updates live as new matching mail arrives.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Criteria</dt>
+          <dd>The conditions a Search Folder uses to decide which emails to show.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Browse (in Search Folders)</dt>
+          <dd>The step where you choose which folders the Search Folder looks inside.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>AQS</dt>
+          <dd>Advanced Query Search. The formal name for the search operator syntax.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">10</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You are looking for the screen where someone types a search query, opens Advanced Find, or creates a Search Folder.</p>
+      <ul class="plain-list">
+        <li><strong>"Outlook search operators tutorial"</strong> — watch someone type <em>from:</em>, <em>subject:</em>, <em>hasattachment:yes</em>, and combine them.</li>
+        <li><strong>"Outlook Advanced Find tutorial"</strong> — watch Ctrl+Shift+F open the dialog and the three tabs in use.</li>
+        <li><strong>"Outlook Search Folder create tutorial"</strong> — watch the right-click → New Search Folder → Criteria flow in classic Outlook.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day10.html">← Day 10: Folders, categories, and rules</a>
+      <a class="nav-btn nav-next" href="index.html#module-3">Day 12: Calendar and shared mailbox →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 11 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day11.js"></script>
+</body>
+</html>

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 12 — Calendar and Shared Mailbox Management | Email Management Training</title>
+  <link rel="stylesheet" href="day12.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 50%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 12 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 3 · Outlook</p>
+    <h1>Calendar and shared mailbox management</h1>
+    <p class="lede">
+      The client says: "Book a call with Sarah for next Tuesday, and check my calendar first — I might
+      already have something." If you are only managing their inbox, you cannot answer that. You need
+      access to their calendar. Later, the client says: "While I am away, handle anything that comes
+      into support@." If you are only managing one inbox, you cannot see support@. You need access to
+      a shared mailbox. This lesson covers both: calendar delegation, and shared mailbox access — the
+      two things that turn an email manager into an assistant who can actually run a day.
+    </p>
+
+    <section>
+      <h2><span class="num">01</span> Calendar sharing vs. calendar delegation — they are not the same</h2>
+      <p>
+        Outlook gives the client two ways to let you see their calendar. They sound similar. They do
+        very different things.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Sharing a calendar</div>
+          <div>Delegating a calendar</div>
+        </div>
+        <div class="compare-row">
+          <div>Gives you access to <strong>their calendar folder</strong>. You can view it, and if the permission allows, edit events.</div>
+          <div>Gives you the right to <strong>act on their behalf</strong>. You can create meetings, respond to invitations, and manage their schedule as if you were them.</div>
+        </div>
+        <div class="compare-row">
+          <div>You see the calendar. You can move events if given edit rights.</div>
+          <div>You receive meeting invitations <em>sent to the client</em>, and you can accept or decline them on their behalf.</div>
+        </div>
+        <div class="compare-row">
+          <div>Works for any calendar in the mailbox, including secondary calendars.</div>
+          <div>Only works on the <strong>primary calendar</strong>. You cannot delegate a secondary calendar.</div>
+        </div>
+        <div class="compare-row">
+          <div>Available in all Outlook account types, including personal Outlook.com.</div>
+          <div>Only available for <strong>Microsoft 365 work or school accounts</strong> (Exchange Online). It is not supported on personal Outlook.com accounts.</div>
+        </div>
+      </div>
+
+      <p>
+        For a VA managing a client's day, <strong>delegate access</strong> is almost always what you
+        need. Sharing lets you see the calendar. Delegation lets you run it.
+      </p>
+
+      <p class="small-note">
+        If a client only shares their calendar with you, you can see what is on it and move things
+        around. But when a meeting invitation arrives for them, it goes to <em>their</em> inbox, not
+        yours. You cannot accept or decline it for them. That is the gap delegation fills.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> The permission levels, in plain words</h2>
+      <p>
+        Whether the client shares or delegates, Outlook asks them to pick a permission level. These
+        are the four you will see.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Level</div>
+          <div>What you can do</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Reviewer</strong></div>
+          <div>Read the calendar. Cannot change anything.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Author</strong></div>
+          <div>Read the calendar, create new events, and change or delete events <em>you</em> created. Cannot touch events the client created.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Editor</strong></div>
+          <div>Read the calendar, create events, and change or delete <em>any</em> event, including ones the client created.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Delegate</strong></div>
+          <div>Everything Editor can do, plus the right to schedule meetings and respond to invitations <em>on the client's behalf</em>. Meeting replies show "on behalf of" the client.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        In new Outlook and Outlook on the web, the sharing menu shows slightly different labels: "Can
+        view when I'm busy," "Can view titles and locations," "Can view all details," "Can edit," and
+        "Delegate." The meaning is the same — "Can edit" is Editor, "Delegate" is Delegate.
+      </p>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">The one setting most VAs miss</p>
+        <p>When the client delegates the calendar, there is a checkbox: <strong>"Let delegate view private events."</strong> If it is unticked, any event the client marks as Private shows as a blank block on your view. You see that something is there, but not what it is. If the client wants you to manage their full schedule, ask them to tick it. If they do not, respect it — you do not need to know what their therapy appointment is, only that the time is blocked.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> How to set up delegate access — new Outlook and web</h2>
+      <p>
+        The client does this from their own account. These are the steps you send them, or walk them
+        through on a call.
+      </p>
+
+      <ol class="task-list">
+        <li>Open Outlook on the web or new Outlook, signed in as the client.</li>
+        <li>In the navigation pane, click <strong>Calendar</strong>.</li>
+        <li>In the left pane, right-click the primary calendar (usually just called <strong>Calendar</strong>) and choose <strong>Sharing and permissions</strong>. Alternatively, on the Home tab, click <strong>Share</strong> and choose the primary calendar.</li>
+        <li>In the <strong>Sharing and permissions</strong> window, type your name or email address.</li>
+        <li>From the drop-down next to your name, choose <strong>Delegate</strong>.</li>
+        <li>Tick or untick <strong>Let delegate view private events</strong> depending on what the client wants.</li>
+        <li>Click <strong>Share</strong>. You will get an invitation email. Accept it, and the client's calendar appears in your Outlook.</li>
+      </ol>
+
+      <h3>How to do it in classic Outlook</h3>
+      <ol class="task-list">
+        <li>File → <strong>Account Settings</strong> → <strong>Delegate Access</strong>.</li>
+        <li>Click <strong>Add</strong>. Type the delegate's name, select it, click Add, then OK.</li>
+        <li>On the <strong>Delegate Permissions</strong> screen, set the permission for each folder. For the calendar, choose <strong>Editor</strong> or <strong>Delegate</strong> depending on what the client needs.</li>
+        <li>If you want the delegate to receive copies of meeting invitations sent to the client, tick <strong>Delegate receives copies of meeting-related messages sent to me</strong>.</li>
+        <li>Click OK, then OK again.</li>
+      </ol>
+
+      <p class="small-note">
+        Microsoft recommends limiting delegates to one or two people per calendar. If two people are
+        delegates, only one should handle the meeting invitations — otherwise both may try to respond
+        and the client's calendar ends up with duplicate or conflicting replies.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> How to schedule a meeting on behalf of the client</h2>
+      <p>
+        Once the client has delegated the calendar and you have accepted the invitation, the calendar
+        appears in your calendar list. Scheduling on their behalf is almost the same as scheduling
+        your own.
+      </p>
+
+      <ol class="task-list">
+        <li>Open <strong>Calendar</strong> in Outlook.</li>
+        <li>In the calendar list on the left, make sure the client's calendar is ticked so you can see
+        it alongside your own. This lets you check for conflicts before you book anything.</li>
+        <li>Click <strong>New Meeting</strong> (or New Event, if it is not a meeting with attendees).</li>
+        <li>Fill in the attendees, subject, location, and time.</li>
+        <li>Before you send, check the <strong>calendar selector</strong> at the top of the meeting
+        window. It should say the client's calendar, not yours. If it says yours, the meeting will
+        land on your calendar and the client will not see it.</li>
+        <li>Click <strong>Send</strong>. The invitation goes out from the client's calendar, and the
+        client appears as the organiser — with "on behalf of" shown in the meeting details.</li>
+      </ol>
+
+      <p class="small-note">
+        If you are scheduling for a meeting you will not attend, you may need to remove yourself as a
+        required attendee. The client's name stays as the organiser. Check the attendee list before
+        sending.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> Shared mailboxes — what they are and how to get into one</h2>
+      <p>
+        A <strong>shared mailbox</strong> is an inbox that several people open and work in at the same
+        time. It belongs to a <em>role</em>, not a person — support@, info@, orders@, bookings@. The
+        client does not own it. The company owns it. Several people need to see the same emails and
+        work from the same queue.
+      </p>
+      <p>
+        Unlike delegate access, a shared mailbox is created by an <strong>administrator</strong>, not
+        by the person who owns the address. You cannot set one up from inside Outlook. The client's IT
+        admin (or whoever manages their Microsoft 365 account) has to grant you access first.
+      </p>
+
+      <h3>How to add a shared mailbox in new Outlook</h3>
+      <ol class="task-list">
+        <li>Right-click your email address in the left folder pane.</li>
+        <li>Choose <strong>Add shared folder or mailbox</strong>.</li>
+        <li>Type the shared mailbox address — <em>support@northline.com</em> — and click <strong>Add</strong>.</li>
+        <li>The shared mailbox appears under <strong>Shared with me</strong> in the folder pane.</li>
+      </ol>
+
+      <h3>How to add a shared mailbox in classic Outlook</h3>
+      <ol class="task-list">
+        <li>File → <strong>Account Settings</strong> → <strong>Account Settings</strong> (the second one, not Delegate Access).</li>
+        <li>Double-click your own email account, or select it and click <strong>Change</strong>.</li>
+        <li>Click <strong>More Settings</strong> → <strong>Advanced</strong> tab → <strong>Add</strong>.</li>
+        <li>Type the shared mailbox address, click OK, then Next, then Finish, then Close.</li>
+        <li>The shared mailbox appears in your folder pane alongside your own inboxes.</li>
+      </ol>
+
+      <p class="small-note">
+        If the shared mailbox does not appear after you add it, the access permission has probably not
+        been granted yet. The admin has to add you to the <strong>Full Access</strong> list on the
+        shared mailbox in the Microsoft 365 admin center. It can take a few minutes to sync. Check with
+        the admin before you assume something is broken.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> What you can and cannot do inside a shared mailbox</h2>
+      <p>
+        A shared mailbox is not a full account. It sits inside your account, but it is not the same as
+        your own inbox.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>You can</div>
+          <div>You cannot</div>
+        </div>
+        <div class="compare-row">
+          <div>Read, reply to, forward, delete, and move emails.</div>
+          <div>Change the password — there is no password. The mailbox belongs to the organisation.</div>
+        </div>
+        <div class="compare-row">
+          <div>Create folders, labels or categories, and rules inside the mailbox.</div>
+          <div>Use it as your primary sending address unless the admin grants <strong>Send As</strong> or <strong>Send on Behalf</strong> permission.</div>
+        </div>
+        <div class="compare-row">
+          <div>Send emails from the shared address if you have been granted Send As or Send on Behalf.</div>
+          <div>Add it as a full account with its own password — it does not have one.</div>
+        </div>
+        <div class="compare-row">
+          <div>See every email in the shared mailbox, the same as every other person with access.</div>
+          <div>Have a "private" copy — anything you do is visible to everyone else with access to that mailbox.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        Because a shared mailbox has no private space, treat every action as visible. If you are
+        drafting a sensitive reply, draft it in a document first, then paste it in when it is ready.
+        Do not leave half-written drafts in a shared mailbox.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> The daily workflow for calendar and shared mailbox</h2>
+      <p>This is what the combination looks like in practice, across a day.</p>
+
+      <ol class="task-list">
+        <li><strong>Morning — check the calendar first.</strong> Before you triage email, open the client's delegated calendar. Look for conflicts, back-to-back meetings with no gap, and anything that needs preparation. Then open the inbox.</li>
+        <li><strong>Morning — triage email as usual.</strong> When a meeting request arrives, do not just accept it. Check the client's calendar first. If the time clashes, propose an alternative. If the client has a rule about meeting-free mornings, respect it.</li>
+        <li><strong>Midday — check the shared mailbox.</strong> If the client has support@ or info@, check it on the same schedule as the main inbox. New mail in the shared mailbox is still new mail — it still needs triage.</li>
+        <li><strong>Afternoon — book anything that needs booking.</strong> Use the meeting-on-behalf workflow. Check the client's calendar before you send. Confirm the calendar selector is on their calendar, not yours.</li>
+        <li><strong>End of day — send the daily summary.</strong> Include what came into the shared mailbox, what you booked, and anything on the calendar tomorrow that the client needs to prepare for.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> What to watch out for</h2>
+      <ul class="plain-list">
+        <li><strong>Delegate access is not available on personal accounts.</strong> If the client uses a personal Outlook.com address, you cannot be a delegate. You can only share the calendar, with view or edit rights, but not schedule or respond on their behalf.</li>
+        <li><strong>Only the primary calendar can be delegated.</strong> If the client has a second calendar called "Client meetings" or "Personal," you cannot be a delegate on it. Ask the client to share it directly if you need to see it.</li>
+        <li><strong>Private events stay private unless the client allows it.</strong> If the "view private events" box was not ticked, you see the time blocked but no details. That is not a bug. Do not ask the client to change it unless the work genuinely requires it.</li>
+        <li><strong>Shared mailbox access is granted by an admin, not by the client.</strong> If the shared mailbox does not appear, the permission has not been applied yet. Wait a few minutes, then ask the client to check with whoever manages their Microsoft 365 account.</li>
+        <li><strong>Do not create rules or categories inside a shared mailbox without agreeing them with the team.</strong> If three people use the same mailbox and each one builds a different rule set, the mailbox becomes chaos. Agree the system first.</li>
+      </ul>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>Calendar sharing lets you see. Calendar delegation lets you act. A shared mailbox lets you work a queue. Together they are the difference between managing email and managing someone's day.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">09</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. What is the difference between sharing a calendar and delegating a calendar?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Sharing gives you access to the calendar folder. Delegation gives you the right to act on the client's behalf.</strong> A delegate can schedule meetings and respond to invitations. A person you merely share with can see the calendar, and maybe edit events, but cannot act on the client's behalf for meetings.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. The client gives you Editor permission on their calendar. Can you accept a meeting invitation sent to them?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>No. Editor lets you change events, but not respond to invitations on their behalf.</strong> To accept or decline meeting invitations, you need <strong>Delegate</strong> permission, not Editor. The delegate also needs the "delegate receives copies of meeting-related messages" option ticked in classic Outlook, or the invitation has to be forwarded to them another way.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. A client asks you to book a meeting for them. You open Calendar, click New Meeting, fill in the details, and send. The meeting lands on your calendar, not theirs. What did you miss?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The calendar selector.</strong> Before you send a meeting, check that the calendar at the top of the meeting window is the client's calendar, not yours. If it says your calendar, the meeting is on your schedule and the client will not see it. Change it to the client's calendar before sending.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. The client uses a personal Outlook.com address, not a work account. Can you be a delegate on their calendar?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>No.</strong> Delegate access is only available for Microsoft 365 work or school accounts (Exchange Online). It is not supported on personal Outlook.com accounts. On a personal account, the client can only share the calendar with you, with view or edit rights — not delegation.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. A client says: "I have a shared mailbox for support@ and I cannot see it in Outlook." What are the two most likely causes?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Either the admin has not granted you Full Access to the shared mailbox yet, or the permission has been granted but has not synced.</strong> Shared mailbox access is granted by an administrator, not by the client. Check with the client's IT admin. Once the permission is applied, you add it in Outlook via right-click your email address → Add shared folder or mailbox (new Outlook) or File → Account Settings → Change → More Settings → Advanced → Add (classic).</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. You are working inside a shared mailbox and want to draft a sensitive reply before sending it. Why should you draft it somewhere else first?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Because a shared mailbox has no private space.</strong> Anything in Drafts is visible to everyone with access to that mailbox. A half-written sensitive reply can be read, edited, or sent by someone else. Draft it in a document, then paste it in when it is ready to send.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. The client says: "I do not want my VA to see my private calendar events, but I do want them to manage my whole schedule." What do you tell them?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>They can leave "Let delegate view private events" unticked.</strong> You will see the time blocked on the calendar, but the details will be hidden. You can still schedule around the blocked time without knowing what the event is. That is the correct setting if the client wants privacy but still needs you to manage the schedule.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">8. What is the one permission level you need to schedule meetings and respond to invitations on the client's behalf?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Delegate.</strong> Editor lets you change events but not act on the client's behalf for meetings. Reviewer and Author are lower levels that cannot schedule or respond on behalf of the client at all.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">10</span> Glossary — every term used in this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Calendar sharing</dt>
+          <dd>Giving someone access to view or edit a calendar folder. Does not include the right to act on the owner's behalf.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Calendar delegation</dt>
+          <dd>Giving someone the right to schedule meetings and respond to invitations on the calendar owner's behalf.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Reviewer</dt>
+          <dd>Calendar permission that lets you read events but change nothing.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Author</dt>
+          <dd>Calendar permission that lets you read events, create new ones, and change or delete only the ones you created.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Editor</dt>
+          <dd>Calendar permission that lets you read, create, and change or delete <em>any</em> event.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Delegate</dt>
+          <dd>Calendar permission that includes Editor rights plus the right to schedule meetings and respond to invitations on the owner's behalf.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Shared mailbox</dt>
+          <dd>An inbox owned by a role, not a person, that several people access at the same time.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Full Access</dt>
+          <dd>The permission that lets you open and work inside a shared mailbox. Granted by an administrator, not by the person who owns the address.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Send As</dt>
+          <dd>The right to send email from a shared mailbox so it looks like it came from that address, with no mention of your name.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Send on Behalf</dt>
+          <dd>The right to send email from a shared mailbox with both names visible: "You on behalf of the mailbox."</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Calendar selector</dt>
+          <dd>The drop-down at the top of a new meeting that decides which calendar the meeting is saved to.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Primary calendar</dt>
+          <dd>The default calendar in an Outlook account. Only the primary calendar can be delegated.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">11</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You are looking for the screen where someone sets up delegate access, schedules a meeting on behalf of someone else, or adds a shared mailbox.</p>
+      <ul class="plain-list">
+        <li><strong>"Outlook calendar delegate access tutorial"</strong> — watch the Sharing and permissions window in new Outlook or File → Account Settings → Delegate Access in classic.</li>
+        <li><strong>"Schedule meeting on behalf of someone Outlook"</strong> — watch the calendar selector at the top of the meeting window and how the invitation shows "on behalf of."</li>
+        <li><strong>"Add shared mailbox new Outlook"</strong> — watch the right-click → Add shared folder or mailbox flow, and the mailbox appearing under "Shared with me."</li>
+        <li><strong>"Outlook calendar permission levels explained"</strong> — watch a comparison of Reviewer, Author, Editor, and Delegate so the difference is clear in your head.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day11.html">← Day 11: Advanced search</a>
+      <a class="nav-btn nav-next" href="index.html#module-3">Day 13: Quick Steps and add-ins →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 12 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day12.js"></script>
+</body>
+</html>
