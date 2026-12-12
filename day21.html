@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 21 — Phishing, Spam, and Protecting the Inbox | Email Management Training</title>
+  <link rel="stylesheet" href="day21.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 87.5%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 21 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 5 · Client &amp; Career</p>
+    <h1>Phishing, spam, and protecting the inbox</h1>
+    <p class="lede">
+      The client forwards you an email. It says it is from their bank, and it says their account
+      will be locked in 24 hours unless they click a link. The client is busy. They ask you to
+      "just handle it." If you click the link, you hand a stranger the client's banking password. If
+      you forward it to the client without checking, you pass the problem back to them. If you
+      recognise it for what it is and delete it, you have just done the most valuable thing a VA
+      can do in a single click: stopped a scam before it reached the person who would have fallen
+      for it. This lesson is about recognising the four kinds of malicious email, the red flags
+      that give them away, and the settings that keep them out of the inbox in the first place.
+    </p>
+
+    <section>
+      <h2><span class="num">01</span> The four kinds of bad email — and why the difference matters</h2>
+      <p>
+        Not every bad email is the same. A <strong>newsletter</strong> is annoying but safe. A
+        <strong>spam</strong> email is junk you did not ask for. A <strong>phishing</strong> email is
+        trying to steal something. And a <strong>business email compromise</strong> is trying to
+        steal money, often by pretending to be someone the client already trusts. Each one needs a
+        different response.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Type</div>
+          <div>What it is, and what to do</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Newsletter / promotion</strong></div>
+          <div>A company you know, usually after a purchase or a free trial. <strong>Unsubscribe</strong> if you do not want it. It is not dangerous.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Spam</strong></div>
+          <div>Unknown sender, bulk ads, offers you never asked for. <strong>Report as spam, then block</strong> if it repeats. Do not use the unsubscribe link — it confirms your address is live[reference:0].</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Phishing</strong></div>
+          <div>Asks you to log in, pay, confirm details, or open an attachment. <strong>Report as phishing. Do not click anything. Delete</strong>[reference:1].</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Business Email Compromise (BEC)</strong></div>
+          <div>Impersonates an executive, supplier, or colleague to get a payment or sensitive data. Often has no link and no attachment — just a convincing request. <strong>Verify through a separate channel before doing anything</strong>[reference:2].</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        The first two are noise. The second two are attacks. A VA who treats all four the same — by deleting everything — will eventually delete a real email. A VA who treats all four as noise will eventually click something. The skill is telling them apart.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Phishing — the fake email that wants your password</h2>
+      <p>
+        <strong>Phishing</strong> is a fake email designed to look like it comes from someone the
+        client trusts — their bank, a service provider, a government agency, or a colleague — in order
+        to trick them into giving up a password, a bank detail, or a login code[reference:3].
+      </p>
+      <p>
+        The classic phishing email is not sophisticated. It is a mass email sent to thousands of
+        people, hoping a few will click. But some are much more targeted. When a phishing email is
+        designed for one specific person at one specific company, it is called
+        <strong>spear-phishing</strong>. Spear-phishing emails are more convincing because the
+        attacker has done their homework — they know the person's role, their colleagues, and the
+        kind of email they would normally receive[reference:4].
+      </p>
+
+      <h3>What phishing looks like</h3>
+      <ul class="plain-list">
+        <li><strong>“Your account will be locked in 24 hours.”</strong> Urgency is the oldest trick in the book. A real bank does not threaten to lock an account by email with a link[reference:5].</li>
+        <li><strong>“Click here to verify your identity.”</strong> The link goes to a fake login page that looks exactly like the real one. The password you type goes to the attacker, not the bank[reference:6].</li>
+        <li><strong>“You have won a free trip.”</strong> If it sounds too good to be true, it is[reference:7].</li>
+        <li><strong>Poor grammar and spelling.</strong> Not always — AI has made phishing emails much better written — but it is still a red flag when it appears[reference:8].</li>
+        <li><strong>A sender address that is almost right.</strong> <em>@nabbank.com.au</em> instead of <em>@nab.com.au</em>. <em>@paypa1.com</em> instead of <em>@paypal.com</em>. One character different is all it takes[reference:9][reference:10].</li>
+        <li><strong>A link that does not go where it says.</strong> Hover your mouse over the link. The real destination appears in a small box. If the link says “bank.com” but the box says “bank-secure-login.xyz,” do not click it[reference:11].</li>
+      </ul>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">The one rule that catches 90% of phishing</p>
+        <p><strong>Never click a link in an email that asks you to log in.</strong> If the email claims to be from the client's bank, open a new tab, type the bank's address yourself, and log in there. If there is a real problem, the bank's website will tell you. If the email was phishing, the fake site never sees you[reference:12].</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> Business Email Compromise — the scam with no link</h2>
+      <p>
+        <strong>Business Email Compromise</strong> (BEC) is the most expensive kind of email fraud,
+        and the hardest to spot, because there is often nothing to click. There is no suspicious
+        link. No attachment. Just an email that looks like it came from someone the client already
+        trusts, asking for something that sounds reasonable[reference:13].
+      </p>
+
+      <h3>The four common BEC scenarios</h3>
+      <ol class="task-list">
+        <li><strong>CEO fraud.</strong> An email that looks like it is from the boss, asking for an urgent wire transfer. “Can you send this today? I'm in a meeting and can't talk”[reference:14].</li>
+        <li><strong>Supplier fraud.</strong> An email that looks like it is from a regular supplier, saying their bank details have changed. The next invoice should go to a different account — one the attacker controls[reference:15].</li>
+        <li><strong>Payroll diversion.</strong> An email that looks like it is from an employee, asking HR to change their direct deposit details[reference:16].</li>
+        <li><strong>Legal impersonation.</strong> An email that looks like it is from a lawyer or a legal firm, pressuring the client to act on a confidential matter[reference:17].</li>
+      </ol>
+
+      <h3>Why BEC works</h3>
+      <p>
+        BEC works because it exploits trust and process, not technology. The attacker does not need
+        to hack anything. They just need to send an email that looks like it came from the right
+        person at the right time, asking for something the client would normally approve. The
+        warning signs are behavioural, not technical[reference:18].
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>BEC warning sign</div>
+          <div>What it looks like in the email</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Urgency</strong></div>
+          <div>“This needs to go out today.” “The payment is overdue.” “We'll lose the deal if it's not done by Friday.”[reference:19]</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Secrecy</strong></div>
+          <div>“Don't tell anyone yet.” “Keep this between us.” “I can't talk right now, just handle it.”[reference:20]</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Bypassing normal process</strong></div>
+          <div>“Skip the usual approval, I'll sign off later.” “Just send it, we'll sort the paperwork after.”[reference:21]</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Change of bank details</strong></div>
+          <div>“Our bank account has changed, please update your records.” Even if it looks like it came from the real supplier.[reference:22]</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Unavailability of the person</strong></div>
+          <div>“I'm in a meeting, can't take a call.” “My phone is off, just email.” The attacker does not want a phone call because a phone call would reveal the fraud[reference:23].</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Slight change in the email address</strong></div>
+          <div>The display name says “Sarah Chen,” but the actual address is <em>sarah.chen@northline-studio.com</em> instead of <em>@northlinestudio.com</em>. One extra hyphen is all it takes[reference:24].</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Sudden change in writing style</strong></div>
+          <div>The client's contact usually writes short, casual emails. Suddenly the email is formal and stiff — or the reverse. That is a sign the account may be compromised[reference:25].</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <p class="callout-label">The BEC rule that stops every attack</p>
+        <p><strong>Any request involving money or bank details gets verified through a separate channel.</strong> Not by replying to the email. Not by calling the number in the email. By using a phone number or contact detail you already have on file — from the client's own records, not from the message that just arrived[reference:26]. One phone call to a known number stops more BEC attacks than any filter.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> The red flags — the checklist you run on every suspicious email</h2>
+      <p>
+        You do not need to memorise every kind of attack. You need a checklist you can run in ten
+        seconds on any email that feels off. These are the eight red flags.
+      </p>
+
+      <ol class="task-list">
+        <li><strong>Is the sender address exactly right?</strong> Not the display name — the actual address. Click the sender's name to see it. Look for an extra letter, a missing letter, a different domain ending (.co instead of .com), or a free email address where a company address should be[reference:27].</li>
+        <li><strong>Does the link go where it says it goes?</strong> Hover over it. The real URL appears. If they do not match, do not click[reference:28].</li>
+        <li><strong>Is it urgent or threatening?</strong> “Act now or your account will be closed.” Real companies do not create panic by email[reference:29].</li>
+        <li><strong>Is it asking for secrecy?</strong> “Don't tell anyone.” “Keep this between us.” Legitimate business does not require secrecy from the person doing the work[reference:30].</li>
+        <li><strong>Is it asking for money, bank details, or a password?</strong> Those are the three things phishing and BEC are always after. If the email asks for any of them, slow down[reference:31].</li>
+        <li><strong>Does it bypass a normal process?</strong> “Skip the approval.” “Just send it.” A request that skips the usual checks is a request that is trying to avoid being checked[reference:32].</li>
+        <li><strong>Has the writing style changed?</strong> If a regular contact suddenly sounds formal, or a formal contact suddenly sounds casual, the account may be compromised[reference:33].</li>
+        <li><strong>Is there an attachment you were not expecting?</strong> An invoice, a receipt, or a document you did not ask for can carry malware. If you were not expecting it, do not open it[reference:34].</li>
+      </ol>
+
+      <p class="small-note">
+        One red flag is a reason to look closer. Two red flags is a reason to verify. Three red flags is a reason to delete and tell the client.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> Worked example — spotting a BEC email in the wild</h2>
+      <p>
+        Here is a real-looking BEC email. Read it once, then read the breakdown below it.
+      </p>
+
+      <div class="callout">
+        <p class="callout-label">The email</p>
+        <p><strong>From:</strong> Sarah Chen &lt;sarah.chen@northline-studio.com&gt;<br>
+        <strong>Subject:</strong> Urgent — invoice payment</p>
+        <p style="margin-top:10px;">Hi,</p>
+        <p>I'm in back-to-back meetings today and can't take calls. Can you process the attached invoice today? It's overdue and the supplier is threatening to pause the order. It needs to go to the new account — details are on the invoice. Please keep this between us until it's done, I don't want the team worrying about cash flow.</p>
+        <p>Thanks,<br>Sarah</p>
+      </div>
+
+      <p><strong>The red flags, one by one:</strong></p>
+      <ul class="plain-list">
+        <li><strong>Sender address.</strong> The display name is “Sarah Chen,” but the address is <em>sarah.chen@northline-studio.com</em> — with a hyphen. The real domain is <em>northlinestudio.com</em> (no hyphen). One character different.[reference:35]</li>
+        <li><strong>Urgency.</strong> “Overdue,” “threatening to pause the order,” “needs to go today.” The email is trying to make you act before you think.[reference:36]</li>
+        <li><strong>Secrecy.</strong> “Keep this between us.” “Don't want the team worrying.” Legitimate payment requests do not require secrecy.[reference:37]</li>
+        <li><strong>Unavailability.</strong> “I can't take calls.” The attacker does not want a phone call, because a phone call would expose the fraud.[reference:38]</li>
+        <li><strong>Change of bank details.</strong> “It needs to go to the new account.” This is the actual goal of the email — to redirect the payment.[reference:39]</li>
+      </ul>
+
+      <p>
+        Five red flags. Any one of them is a reason to stop. The correct response is not to reply to
+        the email asking “is this really you?” The correct response is to call Sarah on the number
+        already saved in the client's contacts, and ask her directly.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> What to do when you spot one — the four-step response</h2>
+      <p>
+        Spotting the email is half the job. The other half is what you do next. These four steps
+        protect the client, protect you, and make sure the same attack does not work twice.
+      </p>
+
+      <ol class="task-list">
+        <li><strong>Do not click, reply, or forward.</strong> Not even to ask “is this you?” Replying confirms your address is live, and forwarding the email to the client with a question mark passes the problem back to them without your judgment[reference:40].</li>
+        <li><strong>Report it as phishing.</strong> In Gmail: open the email, click the three-dot More menu, choose <strong>Report phishing</strong>. In Outlook: right-click the email, choose <strong>Report</strong> → <strong>Report phishing</strong>. This trains the filter and helps protect everyone else on the same system[reference:41].</li>
+        <li><strong>Verify through a separate channel.</strong> If the email claims to be from the client's bank, call the bank on the number on the client's statement. If it claims to be from a supplier, call the supplier on the number already in the client's records. Never use the contact details in the suspicious email[reference:42].</li>
+        <li><strong>Tell the client — briefly.</strong> One line in the daily summary: “Held a suspicious email claiming to be from [sender]. Flagged it as phishing and verified with [the real contact]. Nothing was clicked.” The client does not need the whole story. They need to know you caught it.</li>
+      </ol>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">What to do if you already clicked</p>
+        <p>
+          If you clicked a link before you realised it was phishing: change the password on the account immediately, turn on two-factor authentication if it is not already on, and tell the client the same day. A mistake reported in an hour is a mistake. A mistake hidden for a week is a breach. The client will forgive the first one.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> The settings that keep the bad email out</h2>
+      <p>
+        You cannot stop every phishing email. But you can make the inbox a much harder target. These
+        are the settings a VA should check in Gmail and Outlook.
+      </p>
+
+      <h3>Gmail</h3>
+      <ul class="plain-list">
+        <li><strong>Report spam and report phishing.</strong> Google says the more you report, the better Gmail gets at catching similar mail. Report every one. Do not just delete it[reference:43].</li>
+        <li><strong>Block the sender.</strong> Open the email, click More → <strong>Block “sender”</strong>. Everything from that address goes to Spam from then on[reference:44].</li>
+        <li><strong>Filter a whole domain.</strong> If a scam keeps coming from different addresses on the same domain, build a filter that sends the whole domain to Spam. Settings → Filters and Blocked Addresses → Create a new filter → From contains <em>@scamdomain.com</em> → Delete it or Apply label “Suspicious.”</li>
+        <li><strong>Safe senders.</strong> If a real client's email keeps going to Spam because of a broken filter, add them to the safe senders list. But add the individual address, not the whole domain — a compromised account on the same domain would also get through[reference:45].</li>
+      </ul>
+
+      <h3>Outlook</h3>
+      <ul class="plain-list">
+        <li><strong>Junk Email settings.</strong> Settings → Mail → Junk email. You can choose how aggressive the filter is, and add safe senders and blocked senders. A blocked sender goes to Junk; a safe sender never does[reference:46].</li>
+        <li><strong>Report phishing.</strong> Right-click the email, choose <strong>Report</strong> → <strong>Report phishing</strong>. Microsoft uses the report to improve its filter for everyone.</li>
+        <li><strong>External sender warning.</strong> If the client is on Microsoft 365, the admin can turn on a banner that appears at the top of every email from outside the organisation. It is a quiet but effective warning: “This email came from outside your organisation.”</li>
+      </ul>
+
+      <h3>Both platforms</h3>
+      <ul class="plain-list">
+        <li><strong>Two-factor authentication (2FA).</strong> On every account you touch. Use an authenticator app, not SMS. A password alone is no longer enough — most BEC attacks succeed because a password was stolen and there was no second step[reference:47].</li>
+        <li><strong>Do not auto-load images.</strong> A tracking pixel in an email image can tell a spammer your address is live. Turning off automatic image loading in Gmail or Outlook stops that signal.</li>
+      </ul>
+
+      <p class="small-note">
+        The most important setting is not a setting at all. It is the habit of reporting every phishing email instead of just deleting it. A deleted email teaches the filter nothing. A reported email teaches it to catch the next one.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> What a VA should never do with a suspicious email</h2>
+      <ul class="dont-list">
+        <li><strong>Never click a link to “see where it goes.”</strong> That is how the attack works. Hover over it instead, and read the real URL in the box that appears.[reference:48]</li>
+        <li><strong>Never reply to ask “is this really you?”</strong> A reply confirms your address is live and tells the attacker the email was read. Call, or use a separate channel.[reference:49]</li>
+        <li><strong>Never forward a suspicious email to the client without flagging it.</strong> Forwarding it to their inbox just passes the danger along. If you must forward it, put “SUSPICIOUS — do not click” in the subject and body.</li>
+        <li><strong>Never open an attachment you were not expecting.</strong> Even from a known sender — their account may be compromised. Confirm by phone before opening.[reference:50]</li>
+        <li><strong>Never use the contact details in the suspicious email.</strong> The phone number and the email address in a BEC email belong to the attacker. Use the number already in the client's records.[reference:51]</li>
+        <li><strong>Never hide a mistake.</strong> If you clicked something, tell the client the same day. A mistake reported fast is recoverable. A mistake hidden is a breach.</li>
+      </ul>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>Phishing wants your password. BEC wants your money. Both work by making you act before you think. The VA who pauses, checks the sender address, hovers over the link, and verifies through a second channel is the VA who stops the attack before it reaches the client.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">09</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. What is the difference between phishing and business email compromise?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Phishing wants your password. BEC wants your money.</strong> A phishing email tries to get you to click a link and type your login details into a fake page. A BEC email tries to get you to approve a payment or change bank details, usually by pretending to be someone the client already trusts. BEC often has no link and no attachment — just a convincing request[reference:52].</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. An email from “Sarah Chen” says the supplier's bank details have changed and the payment needs to go out today. She says she is in a meeting and cannot take a call. What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Stop. Do not process the payment.</strong> Four red flags: urgency (“today”), a change of bank details, unavailability (“cannot take a call”), and a sender address that may be slightly wrong. Call Sarah on the number already saved in the client's contacts — not the number in the email — and ask her directly. If the request is real, she will confirm it. If it is not, you have just stopped a BEC attack.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. You hover over a link in an email and the box says the link goes to “bank-secure-login.xyz” but the text says “bank.com.” What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Do not click it. Report the email as phishing and delete it.</strong> The link text and the real destination do not match. That is one of the clearest signs of phishing. A real bank does not send links that go to a different domain[reference:53].</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. What is the one rule that catches 90% of phishing emails?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Never click a link in an email that asks you to log in.</strong> Open a new tab, type the company's address yourself, and log in there. If there is a real problem, the website will tell you. If the email was phishing, the fake site never sees you[reference:54].</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. You report a phishing email instead of just deleting it. Why does that matter?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Because reporting trains the filter.</strong> A deleted email teaches the system nothing. A reported email tells Gmail or Outlook “this is what phishing looks like,” and the filter gets better at catching similar mail for everyone on the same system[reference:55]. Reporting is a small action with a large effect.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. You clicked a link in a phishing email before you realised what it was. What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Change the password on the account immediately, turn on two-factor authentication, and tell the client the same day.</strong> A mistake reported in an hour is a mistake. A mistake hidden for a week is a breach. The client will forgive the first one. They will not forgive the second[reference:56].</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. What is the difference between a spam email and a phishing email, and why does the difference matter?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Spam is junk you did not ask for. Phishing is an attempt to steal something.</strong> A spam email gets reported as spam and blocked. A phishing email gets reported as phishing, and the link or attachment must not be touched. Treating a phishing email as spam means you might still click the link. Treating spam as phishing wastes the report — but the bigger risk is the other way round[reference:57].</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">8. Why is “I'm in a meeting, can't take a call” a red flag in a BEC email?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Because the attacker does not want you to call.</strong> A phone call would expose the fraud immediately. By claiming they cannot take a call, the attacker keeps the conversation in email — where they can control the story. The rule is: if the email says “don't call,” call[reference:58].</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">10</span> Glossary — every term used in this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Phishing</dt>
+          <dd>A fake email designed to trick someone into giving up a password, bank detail, or login code.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Spear-phishing</dt>
+          <dd>A phishing email designed for one specific person at one specific company, using details the attacker has researched.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Business Email Compromise (BEC)</dt>
+          <dd>A scam that impersonates an executive, supplier, or colleague to get a payment or sensitive data. Often has no link and no attachment.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>CEO fraud</dt>
+          <dd>A BEC scenario where the attacker pretends to be the boss and asks for an urgent wire transfer.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Supplier fraud</dt>
+          <dd>A BEC scenario where the attacker pretends to be a regular supplier and says their bank details have changed.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Spoofing</dt>
+          <dd>Disguising an email address to make it look like it comes from a different domain — for example @nabbank.com.au instead of @nab.com.au.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Two-factor authentication (2FA)</dt>
+          <dd>A second step at login — usually a code from an authenticator app — that a password alone cannot bypass.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Report phishing</dt>
+          <dd>The button in Gmail and Outlook that tells the system an email is malicious, so the filter learns to catch similar mail.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">11</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You are looking for the screen where someone spots a phishing email, reports it, or verifies a suspicious request.</p>
+      <ul class="plain-list">
+        <li><strong>“How to spot phishing email real examples”</strong> — watch a breakdown of real phishing emails with the red flags pointed out one by one.</li>
+        <li><strong>“Business email compromise example”</strong> — watch a BEC email being analysed so you see the pattern before it arrives in your inbox.</li>
+        <li><strong>“Gmail report phishing tutorial”</strong> — watch the exact steps: open the email, three-dot menu, Report phishing.</li>
+        <li><strong>“Outlook junk email settings safe senders”</strong> — watch the Junk Email settings and how to add a safe sender without opening the whole domain.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day20.html">← Day 20: Client onboarding</a>
+      <a class="nav-btn nav-next" href="day22.html">Day 22: Building your own inbox system →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 21 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day21.js"></script>
+</body>
+</html>

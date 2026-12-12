@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 15 — Using AI to Draft and Summarize Emails | Email Management Training</title>
+  <link rel="stylesheet" href="day15.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 62.5%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 15 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 4 · Advanced Workflows</p>
+    <h1>Using AI to draft and summarize emails</h1>
+    <p class="lede">
+      A client forwards you a thread with 40 replies and says "what happened here?" Twenty minutes
+      ago, that meant reading all 40. Now it means asking an AI tool to summarize, reading the
+      summary, and spot-checking the parts that matter. That is a real productivity gain. But the
+      same tool that summarizes a thread can leak the client's confidential information, invent
+      facts, or send an email that sounds like nobody wrote it. This lesson is about using AI on
+      email without causing any of those three problems.
+    </p>
+
+    <section>
+      <h2><span class="num">01</span> What AI can do with email — and what it cannot</h2>
+      <p>
+        <strong>AI</strong> — the tools like ChatGPT, Claude, and Google Gemini that generate text —
+        is genuinely useful for email. But only for specific jobs. A VA who knows what AI is good at,
+        and what it is not, gets speed without risk. A VA who treats AI as a magic button sends
+        wrong emails faster.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>AI is good at</div>
+          <div>AI is bad at</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Summarizing a long thread.</strong> "What was agreed, what is open, what needs a decision this week."</div>
+          <div><strong>Knowing the client's voice</strong> unless you tell it, in detail, with examples.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Drafting a first pass.</strong> A rough version you then rewrite in the client's voice.</div>
+          <div><strong>Knowing context that isn't in the email.</strong> The history, the relationship, the thing the client said on the phone.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Changing tone.</strong> "Rewrite this to sound less formal" or "less annoyed."</div>
+          <div><strong>Making judgment calls</strong> about sensitive emails — angry customers, legal threats, personal topics.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Extracting action items.</strong> "What does this thread require me to do?"</div>
+          <div><strong>Verifying facts.</strong> It will happily invent a price, a date, or a name that sounds plausible.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Translating.</strong> From one language to another, with reasonable accuracy.</div>
+          <div><strong>Understanding relationships.</strong> Who is the boss, who is the difficult client, who must not be CC'd.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        The pattern is this: AI is good at processing text you already have, and bad at knowing things that are not in the text. If the answer depends on context the AI cannot see, you need to give it — or handle it yourself.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> The privacy line — the thing that gets VAs fired</h2>
+      <p>
+        This is the most important part of the lesson, so read it twice. Every time you paste a client's email into an AI tool, that text leaves the client's account and lands on someone else's server. Whether that is safe depends entirely on which tool you are using and which plan the client is paying for.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Type of AI tool</div>
+          <div>What happens to your data</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Free consumer tier</strong> — ChatGPT Free, Claude Free, Gemini Free</div>
+          <div>Assume your conversations <strong>may be used to train the model</strong>. Do not paste client emails. Do not paste anything confidential. Ever.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Paid consumer tier</strong> — ChatGPT Plus, Claude Pro, Gemini Advanced</div>
+          <div>Better controls exist, and most have a setting to opt out of training. Still not designed for confidential business data. Check the settings before you paste anything.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Business tier</strong> — ChatGPT Team, Claude Team</div>
+          <div>Comes with a <strong>data processing agreement</strong> (DPA) — a contract where the vendor promises not to train on your data. Safer, but you are still sending the client's information to a third party.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Microsoft 365 Copilot</strong> — built into Outlook</div>
+          <div>The data stays inside the client's <strong>tenant</strong> — their Microsoft 365 account. It does not train on their data. This is the safe option <em>if the client already pays for it</em>.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Google Gemini for Workspace</strong> — built into Gmail</div>
+          <div>Same as Copilot: data stays inside the client's Workspace tenant, no training on their data. Safe <em>if the client already pays for it</em>.</div>
+        </div>
+      </div>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">The rule for a VA</p>
+        <p><strong>If the client has Copilot for Microsoft 365 or Gemini for Google Workspace, use that.</strong> The data never leaves their account. <strong>If they don't, do not paste their emails into a free AI tool.</strong> You are handing the client's confidential information to a third party. That may violate their NDA, and it definitely violates their trust.</p>
+      </div>
+
+      <p>
+        If you want to use AI on a client's email without a business-tier tool, there is a way:
+        <strong>de-identify the text first</strong> — remove names, addresses, company names, account
+        numbers, anything that identifies the client or the people in the email. Replace "Sarah Chen
+        at Northline" with "the client." Replace "Invoice 1042" with "the invoice." Then the AI can
+        work on the shape of the email without seeing anything confidential.
+      </p>
+      <p class="small-note">
+        De-identifying works for "summarize the shape of this thread" or "rewrite this to sound less formal." It does not work for "reply to this specific customer with their specific order details." For that, you need a safe tool or you write it yourself.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> Which tool to use — the four you will meet</h2>
+      <p>
+        The AI tool landscape changes every few months, but four names cover almost everything a VA
+        will encounter. What matters is not which one is "best" — it is which one the client has
+        access to, and whether that access is business-grade.
+      </p>
+
+      <ul class="plain-list">
+        <li><strong>Microsoft 365 Copilot</strong> — Microsoft's AI built into Outlook, Word, Excel, and Teams. If the client pays for Microsoft 365 Copilot, this is the safest option for their email. It summarizes threads, drafts replies, and never leaves the Microsoft tenant.</li>
+        <li><strong>Google Gemini for Workspace</strong> — Google's AI built into Gmail, Docs, and Sheets. The Google equivalent of Copilot. Safe if the client pays for the Gemini add-on to their Workspace plan.</li>
+        <li><strong>ChatGPT</strong> — OpenAI's standalone tool. The most widely used. Free tier assumes training on your data; paid tiers give more control; business tiers come with a DPA.</li>
+        <li><strong>Claude</strong> — Anthropic's standalone tool. Similar structure to ChatGPT: free tier, paid tier, business tier with a DPA.</li>
+      </ul>
+
+      <p class="small-note">
+        If the client is on Outlook and has Copilot, use Copilot. If the client is on Gmail and has Gemini, use Gemini. Only reach for ChatGPT or Claude when the client has no built-in option — and then, only on de-identified text.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> How to prompt — the four-part formula</h2>
+      <p>
+        The instruction you type into an AI tool is called a <strong>prompt</strong>. A vague prompt
+        gets a vague answer. A specific prompt gets a usable draft. The four things every email
+        prompt needs are: <strong>role, context, constraint, and output</strong>.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Part</div>
+          <div>What it does — with an example</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Role</strong></div>
+          <div>Tells the AI who it is writing for. "Act as an email assistant for Sarah Chen, founder of a design studio."</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Context</strong></div>
+          <div>Tells the AI what the email is about and who it is going to. "The email is from a vendor asking about an invoice that Sarah has already paid."</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Constraint</strong></div>
+          <div>Tells the AI the rules. "Keep it under 80 words. Match Sarah's voice — she writes casually, uses dashes, signs off 'Cheers.'"</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Output</strong></div>
+          <div>Tells the AI what to produce. "Give me two versions — one more formal, one more casual. Both under 80 words."</div>
+        </div>
+      </div>
+
+      <h3>Bad prompt vs. good prompt</h3>
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Bad prompt — vague result</div>
+          <div>Good prompt — usable draft</div>
+        </div>
+        <div class="compare-row">
+          <div>"Write a reply to this email."</div>
+          <div>"Act as an email assistant for Sarah Chen, founder of a design studio. She writes casually — uses 'Hey,' dashes, signs off 'Cheers.' The email is from a vendor asking about an invoice Sarah has already paid. Write a reply under 80 words that confirms the payment went out and asks them to confirm receipt. Give me one version."</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        The good prompt takes about 30 seconds to type. It saves 5 minutes of rewriting the AI's generic output. That is the trade.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> The voice problem — AI does not sound like your client</h2>
+      <p>
+        AI tools default to a generic professional voice: "I hope this email finds you well. I am
+        writing to follow up on..." That voice is fine for a corporate template. It is terrible for a
+        client who actually writes like a human being.
+      </p>
+
+      <h3>Default AI output vs. the client's actual voice</h3>
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Default AI output</div>
+          <div>The client's actual voice</div>
+        </div>
+        <div class="compare-row">
+          <div>"Dear Michael, I hope this email finds you well. I am writing to follow up on the invoice that was sent last week. Please let me know if you have any questions."</div>
+          <div>"Hey Mike — quick nudge on the invoice from last week. Any questions, just shout."</div>
+        </div>
+      </div>
+
+      <p>
+        The way to fix this is to give the AI a sample of the client's writing before you ask it to
+        draft. Paste two or three real emails the client wrote, and say: "Match this voice." The
+        output will not be perfect, but it will be in the right zone — and you will spend 2 minutes
+        editing instead of 10 minutes rewriting.
+      </p>
+
+      <p class="small-note">
+        This is why Day 3's Sent-folder exercise still matters. The best way to prompt AI for voice matching is to copy three of the client's real emails into the prompt and say "match this."
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> Summarizing a long thread — worked example</h2>
+      <p>
+        <strong>The situation:</strong> The client forwards you a 40-message thread with the subject
+        "Contract negotiation — Northline" and says: "Catch me up, what am I signing?"
+      </p>
+      <p>
+        You could read all 40 messages. That takes 25 minutes. Or you could ask the AI to summarize,
+        then spot-check the parts that matter. That takes 3 minutes.
+      </p>
+
+      <p><strong>The prompt:</strong></p>
+      <p class="small-note" style="font-style: normal;">
+        Summarize this email thread in five bullet points. Cover: (1) what both sides have agreed to, (2) what is still open, (3) any changes to the original terms, (4) any deadlines mentioned, (5) what the client needs to decide this week. Keep each bullet to one sentence. Do not add anything that is not in the thread.
+      </p>
+
+      <p><strong>What the AI returns (example):</strong></p>
+      <ul class="plain-list">
+        <li>Both sides agreed to a 12-month term at $4,200/month, starting March 1.</li>
+        <li>Northline wants a 30-day termination clause; the client is asking for 60.</li>
+        <li>Two changes were made: payment moves from net-30 to net-15, and the scope now includes monthly reporting.</li>
+        <li>Signature deadline is February 28.</li>
+        <li>The client needs to decide whether to accept the 30-day termination or push for 60.</li>
+      </ul>
+
+      <p>
+        Now the important part: <strong>you check the summary against the thread before you send it to
+        the client.</strong> Open the thread, scroll through, and verify each bullet. If the AI got the
+        termination clause wrong — if it said 30 but the thread said 90 — you catch it here, not when
+        the client signs the wrong contract.
+      </p>
+
+      <div class="callout">
+        <p class="callout-label">The rule for summaries</p>
+        <p>A summary you send to the client without checking it is a liability. The AI does not know what matters in this particular negotiation. You do. Read the summary, check the numbers, check the dates, check the names, then send it.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> The hallucination trap — verify anything factual</h2>
+      <p>
+        AI tools make things up. Not on purpose — the technical term is <strong>hallucination</strong>
+        — but the effect is the same. When an AI does not know something, it produces a plausible-sounding
+        answer instead of saying "I don't know." A price. A date. A name. A commitment. It will
+        invent all of them if you let it.
+      </p>
+
+      <h3>The three things to check every time</h3>
+      <ul class="plain-list">
+        <li><strong>Numbers.</strong> Prices, amounts, quantities, percentages, dates. If the AI says "$4,200" and you did not see $4,200 in the source text, do not trust it. Open the thread and verify.</li>
+        <li><strong>Commitments.</strong> "The vendor agreed to extend the deadline." Did they? Or did the AI infer it from something that sounded like an agreement? Check the actual reply from the vendor.</li>
+        <li><strong>Names and roles.</strong> "Sarah agreed to handle this." Was it Sarah, or was it the person Sarah was replying to? AI gets names wrong when a thread has more than two people on it.</li>
+      </ul>
+
+      <p>
+        This is not about being paranoid. It is about treating AI output the way you would treat a
+        draft from a new intern. It sounds confident, but it has not read the whole history, and it
+        has no idea what the stakes are.
+      </p>
+
+      <p class="small-note">
+        The single best habit: when the AI gives you a summary or a draft, open the original email in the next tab and read it alongside the AI output. If the AI said something the original did not say, delete it.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">08</span> The review checklist — AI is a draft, not a send</h2>
+      <p>
+        Every email the AI helps you write goes through the same checklist before it reaches the
+        client's outbox. This is the same 60-second proofread from Day 3, with three extra checks for
+        AI-specific problems.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Check</div>
+          <div>Why it matters</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Does it sound like the client?</strong></div>
+          <div>AI defaults to a generic voice. If the client writes "Hey Mike," the AI's "Dear Michael" is wrong, no matter how polished it is.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Are the facts right?</strong></div>
+          <div>Numbers, dates, names, commitments. Every one of them. Open the source email and check.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Did the AI invent anything?</strong></div>
+          <div>Look for details that sound specific but are not in the source. "As discussed on Tuesday" — was it Tuesday? Check.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Is the tone right?</strong></div>
+          <div>AI defaults to polite-neutral. If the email is an angry reply, polite-neutral is wrong. If it is a thank-you, polite-neutral is fine.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Is anything confidential in it?</strong></div>
+          <div>If the AI put something in the draft that should not be in the reply — an internal note, a private comment — remove it before sending.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Would you sign this?</strong></div>
+          <div>The final check. If the AI drafted something you would not put your own name to, do not put the client's name to it.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">09</span> What you never do with AI on email</h2>
+      <ul class="dont-list">
+        <li><strong>Paste client emails into a free AI tool.</strong> The data may be used for training. Use a business-tier tool, de-identify first, or handle it yourself.</li>
+        <li><strong>Send AI output without reading it.</strong> The AI does not know the client's voice, the relationship, or the stakes. You do.</li>
+        <li><strong>Let AI write the final reply to a sensitive email.</strong> Angry customers, legal issues, personal topics. AI can give you a starting point, but you write the version that goes out.</li>
+        <li><strong>Trust the AI's summary without checking it.</strong> A summary is only useful if the facts in it are right. Check the numbers and names before you send it to the client.</li>
+        <li><strong>Set up an AI auto-reply on a live inbox.</strong> An AI that answers every email automatically is an AI that will eventually say something wrong under the client's name. Use AI to draft, not to send.</li>
+        <li><strong>Assume the AI knows what the client would want.</strong> It does not know the client. You do. That is the whole job.</li>
+      </ul>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>AI is a tool that processes text. It does not know your client, it does not know the relationship, and it does not know what matters. You do. Use AI to save typing time, not thinking time.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">10</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. A client asks you to summarize a 40-message thread. You have a free ChatGPT account. What do you do first?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Stop.</strong> A free AI account may train on your data. Pasting 40 client emails into a free tier hands the client's confidential information to a third party. Either de-identify the thread first, or use a safe tool (Copilot, Gemini for Workspace, or a business-tier account), or summarize it yourself. Do not use the free tier on client emails.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. The client has Microsoft 365 Copilot in Outlook. Can you use it to summarize a client thread?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Yes.</strong> Copilot for Microsoft 365 keeps the data inside the client's tenant and does not train on it. This is the safe option. Still check the summary before you send it to the client — the privacy is fine, but the facts still need verifying.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. AI drafts a reply that says "I've attached the updated contract." The original email did not mention an attachment. What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Remove it.</strong> The AI invented the attachment. That is a hallucination. If you send it, the client's customer replies "there's no attachment" — and the client looks disorganized. Every claim in an AI draft has to be checked against the source. If it is not there, it does not go out.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. You ask the AI to write a reply, and it opens with "Dear Michael, I hope this email finds you well." The client writes "Hey Mike." What went wrong, and how do you fix it?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The prompt did not include the client's voice.</strong> AI defaults to a generic professional tone. Fix it by pasting two or three of the client's real emails into the prompt and saying "match this voice." Then edit the output before sending. It will be closer, but still not perfect — the edit is the job.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. The AI summarizes a thread and says "the vendor agreed to extend the deadline to March 15." You check the thread. The vendor asked for March 15 but the client never agreed. What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Correct the summary before sending it to the client.</strong> The AI inferred an agreement where none existed. If you send the summary as-is, the client thinks the deadline is March 15 when it is still open. That is the hallucination trap. Check every commitment against the actual reply.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. The client says "set up AI to reply to all my emails automatically." What do you tell them?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>No.</strong> An AI that replies automatically will eventually say something wrong — a made-up fact, the wrong tone, a commitment the client never agreed to — under the client's name. AI is a drafting tool, not a sender. You can build an automatic <em>acknowledgement</em> ("we've received your email, you'll hear back within one business day"), but the actual reply goes through you.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. You are not sure whether the client's AI tool is safe for confidential emails. What do you do?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Ask the client.</strong> Ask which AI tool they use, which plan they are on, and whether that plan includes a data processing agreement. If they do not know, do not paste client emails into it. De-identify the text, or use a tool you know is safe, or handle the email yourself.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">8. AI gives you a draft. It is polished, confident, and well-structured. Why should you still read it before sending?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Because polished and correct are different things.</strong> AI produces confident-sounding text whether or not the facts in it are right. It does not know the client's voice, the history of the relationship, or what matters in this particular situation. You do. The draft is a starting point. The send is your responsibility.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">11</span> Glossary — every term used in this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>AI (Artificial Intelligence)</dt>
+          <dd>Tools like ChatGPT, Claude, and Gemini that generate text from a prompt.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Prompt</dt>
+          <dd>The instruction you type into an AI tool. A good prompt has role, context, constraint, and output.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Hallucination</dt>
+          <dd>When an AI produces a fact, name, or number that sounds plausible but is not in the source. AI hallucinates because it generates likely-sounding text, not verified text.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Copilot</dt>
+          <dd>Microsoft's AI built into Microsoft 365. Keeps data inside the client's tenant. Safe for confidential email if the client pays for it.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Gemini</dt>
+          <dd>Google's AI built into Google Workspace. Keeps data inside the client's Workspace tenant. Safe for confidential email if the client pays for it.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Tenant</dt>
+          <dd>The client's Microsoft 365 or Google Workspace account. Data inside the tenant stays under the client's control.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>DPA (Data Processing Agreement)</dt>
+          <dd>A contract with an AI vendor that says they will not train on your data. Business tiers usually have one; free tiers usually do not.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>De-identify</dt>
+          <dd>Remove names, addresses, account numbers, and anything else that identifies the client before pasting text into an AI tool.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">12</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You are looking for the screen where someone writes a prompt, reads the output, and edits it before sending.</p>
+      <ul class="plain-list">
+        <li><strong>"Microsoft Copilot Outlook summarize thread tutorial"</strong> — watch Copilot in Outlook summarize a long thread and draft a reply.</li>
+        <li><strong>"ChatGPT prompt writing tutorial for email"</strong> — watch a before/after of a vague prompt and a specific one.</li>
+        <li><strong>"AI email drafting voice matching"</strong> — watch someone paste the client's real emails into a prompt to match their voice.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day14.html">← Day 14: Automation basics</a>
+      <a class="nav-btn nav-next" href="day16.html">Day 16: Inbox health reports →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 15 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day15.js"></script>
+</body>
+</html>

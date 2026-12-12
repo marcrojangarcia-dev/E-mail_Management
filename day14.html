@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 14 — Automation Basics: Zapier and Power Automate | Email Management Training</title>
+  <link rel="stylesheet" href="day14.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" style="width: 58.33%;"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a class="back-link" href="index.html">← All days</a>
+      <span class="day-chip">Day 14 of 24</span>
+    </div>
+  </header>
+
+  <main class="wrap lesson">
+
+    <p class="kicker">Module 4 · Advanced Workflows</p>
+    <h1>Automation basics: Zapier and Power Automate</h1>
+    <p class="lede">
+      Every day, the same email arrives from the same vendor with the same invoice attached. Every
+      day, you download it, rename it, and save it to the same folder. Every day, it takes four
+      minutes. Over a month, that is nearly two hours spent doing something a machine could do in
+      four seconds. This lesson is about the two tools that stop that: <strong>Zapier</strong> and
+      <strong>Power Automate</strong>. You will not become an automation expert by the end. You will
+      know what they are, when to use which, and how to build the three automations that save a VA
+      the most time.
+    </p>
+
+    <section>
+      <h2><span class="num">01</span> The idea — one thing happens, another thing follows</h2>
+      <p>
+        Every automation tool works on the same simple idea. Something happens in one app — that is
+        the <strong>trigger</strong>. Something else happens in response — that is the
+        <strong>action</strong>. A trigger and an action together make one automation.
+      </p>
+      <p>
+        Zapier calls that pair a <strong>Zap</strong>. Power Automate calls it a <strong>flow</strong>.
+        The name is different; the idea is identical. If this, then that.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Trigger — the "if this"</div>
+          <div>Action — the "then that"</div>
+        </div>
+        <div class="compare-row">
+          <div>A new email arrives from a specific sender.</div>
+          <div>Save the attachment to a Google Drive folder.</div>
+        </div>
+        <div class="compare-row">
+          <div>An email gets a specific label.</div>
+          <div>Create a task in the client's task manager.</div>
+        </div>
+        <div class="compare-row">
+          <div>A form is submitted on the client's website.</div>
+          <div>Send an acknowledgement email from the client's inbox.</div>
+        </div>
+        <div class="compare-row">
+          <div>An email with "urgent" in the subject arrives.</div>
+          <div>Send a Slack message to the client's phone.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        The trigger always comes first. The action always follows. If you cannot describe the automation as "when X happens, do Y," you are not ready to build it yet.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">02</span> Zapier — the cross-app tool</h2>
+      <p>
+        <strong>Zapier</strong> is the automation tool most small businesses use because it connects
+        to almost everything. Gmail, Google Drive, Slack, Trello, Asana, Airtable, Dropbox, Notion,
+        and thousands of others. If the client uses two apps that are not made by the same company,
+        Zapier is usually the fastest way to connect them.
+      </p>
+
+      <h3>What a Zap looks like</h3>
+      <ol class="task-list">
+        <li><strong>Trigger.</strong> Choose Gmail. Choose "New Email Matching Search" — that lets you use Gmail's search operators to define exactly which emails should fire the automation.</li>
+        <li><strong>Action.</strong> Choose the second app — Google Drive, Slack, Asana. Choose what to do with it.</li>
+        <li><strong>Map the data.</strong> Tell Zapier which part of the email goes where. The attachment goes to Drive. The subject line goes to the task title. The sender's address goes to the notification.</li>
+        <li><strong>Test.</strong> Zapier pulls a real example and shows you what the automation would do. If it looks right, turn it on.</li>
+      </ol>
+
+      <h3>The free plan — what it actually gives you</h3>
+      <p>
+        Zapier's free plan is real, but limited in a way that matters. You get
+        <strong>100 tasks per month</strong>, and each Zap can only have <strong>one trigger and one
+        action</strong>. That is called a <strong>two-step Zap</strong>. No filters, no multi-step
+        logic, no branching.
+      </p>
+      <p>
+        The free plan also checks for new emails every <strong>15 minutes</strong>. So if an email
+        arrives at 9:01, the automation might not fire until 9:15. For an invoice that is fine. For
+        an urgent client request, fifteen minutes is too slow.
+      </p>
+      <p class="small-note">
+        If the client needs an automation that runs more often, or needs more than one action, the paid plan starts at roughly $20 a month. Before you recommend that, ask whether the task is worth $20 a month in saved time. For a VA spending two hours a month on the task, yes. For a task that happens twice a month, no.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">03</span> Power Automate — the Microsoft tool</h2>
+      <p>
+        <strong>Power Automate</strong> is Microsoft's automation tool. It connects Outlook, Teams,
+        SharePoint, Excel, OneDrive, and the rest of the Microsoft 365 ecosystem. If the client is
+        already paying for Microsoft 365, Power Automate is usually included in their plan — no extra
+        subscription needed for the standard connectors.
+      </p>
+
+      <h3>What a flow looks like</h3>
+      <ol class="task-list">
+        <li><strong>Trigger.</strong> Choose the <strong>Office 365 Outlook</strong> connector. The most common trigger is <strong>"When a new email arrives (V3)"</strong> — it fires when an email lands in the inbox. You can add filters so it only fires for a specific sender, subject, or importance.</li>
+        <li><strong>Action.</strong> Choose what happens next. Common actions: <strong>Send an email (V2)</strong>, <strong>Forward an email (V2)</strong>, <strong>Create event (V4)</strong>, <strong>Mark an email as read (V3)</strong>, <strong>Get emails (V3)</strong>.</li>
+        <li><strong>Save and test.</strong> Power Automate runs the flow once to check it works. Then you turn it on.</li>
+      </ol>
+
+      <h3>What the Microsoft 365 plan includes</h3>
+      <p>
+        Microsoft 365 plans include Power Automate with the <strong>standard connectors</strong> —
+        Outlook, Teams, SharePoint, OneDrive, Excel, and the rest of the Microsoft apps. The limit is
+        around <strong>6,000 actions per day</strong> for most Microsoft 365 plans, which is far more
+        than a single VA will ever use.
+      </p>
+      <p class="small-note">
+        The catch: <strong>premium connectors</strong> — things like SQL Server, Dropbox, or some third-party APIs — require a separate paid Power Automate licence. If a client asks you to connect Power Automate to a non-Microsoft tool, check whether that connector is premium before you promise anything.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">04</span> Which one — and why it matters</h2>
+      <p>
+        The choice is not about which tool is "better." It is about which one fits the client's
+        existing stack.
+      </p>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Use Zapier when…</div>
+          <div>Use Power Automate when…</div>
+        </div>
+        <div class="compare-row">
+          <div>The client uses Gmail and apps that are <em>not</em> Microsoft — Google Drive, Slack, Trello, Asana, Notion.</div>
+          <div>The client uses Outlook and the rest of Microsoft 365 — Teams, SharePoint, OneDrive, Excel.</div>
+        </div>
+        <div class="compare-row">
+          <div>You need to connect two tools quickly, without IT involvement.</div>
+          <div>The automation needs to stay inside the client's Microsoft environment, with their existing security and admin controls.</div>
+        </div>
+        <div class="compare-row">
+          <div>The automation is about <strong>external work</strong> — moving data between different services.</div>
+          <div>The automation is about <strong>internal work</strong> — routing emails to Teams, saving files to SharePoint, updating Excel.</div>
+        </div>
+        <div class="compare-row">
+          <div>You need a wider range of Gmail triggers — <em>New Email Matching Search</em>, <em>New Labeled Email</em>, <em>New Starred Email</em>, <em>New Attachment</em> — and actions like <em>Add Label to Email</em>.</div>
+          <div>You need deep Outlook integration — calendar events, shared mailboxes, Teams notifications, all in one flow.</div>
+        </div>
+      </div>
+
+      <p class="small-note">
+        The short version: Zapier for the outside world, Power Automate for the inside world. If the client is on Gmail and uses Slack, Zapier. If the client is on Outlook and uses Teams, Power Automate. If the client is on Gmail but the rest of their stack is Microsoft, it gets messy — ask the client which tool their IT team supports before you build anything.
+      </p>
+    </section>
+
+    <section>
+      <h2><span class="num">05</span> Three automations a VA should know how to build</h2>
+      <p>
+        These are the three that save the most time for the least complexity. Build them in a test
+        account first, never on the client's live inbox.
+      </p>
+
+      <h3>1. Save every invoice attachment to a folder</h3>
+      <p><strong>Trigger:</strong> A new email arrives with "invoice" in the subject, or from a specific vendor's address.</p>
+      <p><strong>Action:</strong> Upload the attachment to a Google Drive or OneDrive folder named "Invoices."</p>
+      <p><strong>Why:</strong> This is the single most repeated manual task in inbox management. One automation removes the download-rename-upload loop entirely.</p>
+
+      <h3>2. Turn a labelled email into a task</h3>
+      <p><strong>Trigger:</strong> An email gets the Gmail label "To reply," or the Outlook category "Action."</p>
+      <p><strong>Action:</strong> Create a task in the client's task manager — Asana, Trello, Microsoft To Do — with the email subject as the task title and a link back to the thread.</p>
+      <p><strong>Why:</strong> It connects Day 5 (labels) to Day 6 (Inbox Zero) automatically. The moment you label something as needing a reply, the task appears in the list you already check.</p>
+
+      <h3>3. Send a notification when an urgent email arrives</h3>
+      <p><strong>Trigger:</strong> A new email arrives with "urgent" in the subject, or from a specific VIP contact.</p>
+      <p><strong>Action:</strong> Send a Slack message or a Teams message to the client's phone, with the sender and the subject line.</p>
+      <p><strong>Why:</strong> The client does not have to refresh their inbox to know something important arrived. The notification gives them the sender and subject; they decide whether to open it now or later.</p>
+
+      <div class="callout callout-teal">
+        <p class="callout-label">The test before the live inbox</p>
+        <p>Build every automation in a personal test account first. Run it with real emails you do not need. Watch what it does for a week. Only then build it on the client's account — and even then, tell the client what you are building and why. An automation that runs on the client's inbox without their knowledge is not a tool. It is a risk.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">06</span> The limits — what breaks, and why</h2>
+
+      <div class="compare-table two-col">
+        <div class="compare-row compare-head">
+          <div>Limit</div>
+          <div>What it means in practice</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Zapier free plan: 100 tasks/month</strong></div>
+          <div>A task is one trigger plus one action. If the automation fires 100 times, the free plan stops. If the client gets 100 invoices a month, the free plan is exactly enough — and exactly not enough if they get 101.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Zapier free plan: two-step Zaps only</strong></div>
+          <div>One trigger, one action. No filters, no multi-step logic. If the automation needs to say "only if the sender is X," that is a filter, and filters require a paid plan.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Zapier free plan: 15-minute polling</strong></div>
+          <div>Zapier checks for new emails every 15 minutes. An email that arrives at 9:01 might not trigger until 9:15. For invoices and receipts, fine. For urgent notifications, too slow.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Power Automate: premium connectors</strong></div>
+          <div>Standard connectors — Outlook, Teams, SharePoint — are included in Microsoft 365. Premium connectors — SQL Server, Dropbox, some third-party APIs — need a separate licence. Check before you promise a connection.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Power Automate: 6,000 actions/day</strong></div>
+          <div>Far more than a single VA uses. But a flow with many steps running on a high-volume inbox can add up. If a flow runs 100 times a day and has 10 actions, that is 1,000 actions. Still under the limit, but worth knowing.</div>
+        </div>
+        <div class="compare-row">
+          <div><strong>Both: authentication expiry</strong></div>
+          <div>If the client changes their password or their admin changes security settings, the automation can stop working. It does not send a warning. It just goes quiet. Check the automation's status once a week, not once a month.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">07</span> What a VA should never automate</h2>
+      <ul class="dont-list">
+        <li><strong>Replying to an angry customer.</strong> A template that fires automatically on an angry email reads as cold, and the customer can tell. Draft it yourself.</li>
+        <li><strong>Sending emails from the client's address without their approval.</strong> An automation that sends an email under the client's name, without the client knowing, is a trust problem, not a productivity win.</li>
+        <li><strong>Deleting anything.</strong> An automation that deletes emails is the one mistake you cannot take back. Archive instead. Let the client decide what gets deleted.</li>
+        <li><strong>Forwarding to an address you have not verified.</strong> A forwarding automation that goes to the wrong address sends the client's email to a stranger. Verify the address before you build it, and test with a harmless email first.</li>
+        <li><strong>Anything on the client's live inbox before you have tested it on your own.</strong> Build in a test account. Run it for a week. Then build it on the client's account, with their knowledge.</li>
+      </ul>
+    </section>
+
+    <div class="keyline">
+      <p class="keyline-label">Remember this</p>
+      <p>An automation is a rule that runs outside Outlook and Gmail. It saves time when it is built carefully, and it creates problems when it is built quickly. Build it small, test it on yourself, and tell the client what it does before it touches their inbox.</p>
+    </div>
+
+    <section class="quiz">
+      <h2><span class="num">08</span> Practice scenarios</h2>
+      <p class="small-note">Answer out loud before you reveal. If you can explain it simply, you know it.</p>
+
+      <div class="quiz-item">
+        <p class="quiz-q">1. A client uses Gmail and Slack. They want a Slack message every time an email from their biggest customer arrives. Zapier or Power Automate, and why?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Zapier.</strong> Gmail and Slack are both outside the Microsoft ecosystem. Zapier connects them in a two-step Zap — Gmail trigger, Slack action. Power Automate can connect to Gmail, but its strength is the Microsoft stack, and Slack is a premium connector. Zapier is the shorter path.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">2. A client uses Outlook and Teams. They want a Teams message every time an email from their biggest customer arrives. Zapier or Power Automate, and why?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Power Automate.</strong> Outlook and Teams are both Microsoft. Power Automate's standard connectors include both, and the client is already paying for Microsoft 365, so there is no extra subscription. A two-step flow — "When a new email arrives" and "Post a message in a chat or channel" — does the job.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">3. You build a Zapier automation on the free plan that saves invoice attachments to Google Drive. The client gets 120 invoices a month. What happens?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>It stops at 100 tasks.</strong> The free plan gives 100 tasks per month. The client gets 120 invoices, so 20 invoices go unsaved. Either upgrade to a paid plan or reduce what the automation fires on — for example, only fire on invoices from a specific vendor, not every invoice.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">4. What is the difference between a trigger and an action, in one sentence?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The trigger is what starts the automation. The action is what happens in response.</strong> "When a new email arrives" is the trigger. "Save the attachment to Drive" is the action. One without the other is not an automation.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">5. A client asks you to build an automation that replies to every email that comes into their support address. What do you tell them?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>You can build an acknowledgement, but not a reply.</strong> An automatic "we have received your email and will reply within one business day" is safe and useful. An automatic reply that tries to answer the question is not — it will get something wrong eventually, and it goes out under the client's name. Draft the real replies yourself.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">6. You build an automation on the client's live inbox without telling them. It works perfectly for three weeks. What is the problem?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>The problem is not whether it works. It is that the client did not know.</strong> An automation can read the contents of every email, send email from the client's address, and move files. The client has a right to know what is running on their account. Tell them what you are building before you build it, every time.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">7. A flow that has worked for two months suddenly stops firing. What are the two most likely causes?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Authentication expiry, or a task limit.</strong> If the client changed their password or their admin changed security settings, the automation loses its connection and goes quiet. If the client is on Zapier's free plan and hit 100 tasks, the Zap stops for the rest of the month. Check the automation's status first, then the connection, then the task count.</p>
+        </div>
+      </div>
+
+      <div class="quiz-item">
+        <p class="quiz-q">8. What is the one automation you should never build for a client?</p>
+        <button class="reveal-btn" aria-expanded="false">Show answer</button>
+        <div class="quiz-a">
+          <p><strong>Anything that deletes emails or sends replies under the client's name without their knowledge.</strong> Deletion cannot be undone, and a reply that goes out under the client's name is a trust problem. Archive instead of delete. Draft replies yourself instead of automating them. If the client explicitly asks for an automated reply, build an acknowledgement, not an answer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">09</span> Glossary — every term used in this lesson</h2>
+      <div class="glossary">
+        <div class="gloss-item">
+          <dt>Trigger</dt>
+          <dd>The event that starts an automation. "When a new email arrives" is a trigger.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Action</dt>
+          <dd>What the automation does after the trigger fires. "Save the attachment to Drive" is an action.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Zap</dt>
+          <dd>Zapier's name for one automation — a trigger and an action.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Flow</dt>
+          <dd>Power Automate's name for one automation — a trigger and an action.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Two-step Zap</dt>
+          <dd>A Zap with one trigger and one action. The only kind the Zapier free plan allows.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Polling</dt>
+          <dd>How often the automation checks for new emails. Zapier's free plan checks every 15 minutes.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Standard connector</dt>
+          <dd>A connector included in a Microsoft 365 plan — Outlook, Teams, SharePoint, OneDrive.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>Premium connector</dt>
+          <dd>A connector that needs a separate paid Power Automate licence — SQL Server, Dropbox, some third-party APIs.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>New Email Matching Search</dt>
+          <dd>A Zapier Gmail trigger that fires only when an email matches a Gmail search query.</dd>
+        </div>
+        <div class="gloss-item">
+          <dt>When a new email arrives (V3)</dt>
+          <dd>The most common Power Automate Outlook trigger. Fires when an email lands in the inbox, with optional filters for sender, subject, or importance.</dd>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">10</span> Watch it done</h2>
+      <p>Paste one of these into YouTube and watch a short walkthrough. You are looking for the screen where someone builds a trigger and an action.</p>
+      <ul class="plain-list">
+        <li><strong>"Zapier Gmail to Google Drive tutorial"</strong> — watch the trigger selection, the action selection, and the test step.</li>
+        <li><strong>"Power Automate Outlook send email flow tutorial"</strong> — watch the Office 365 Outlook connector, the "When a new email arrives" trigger, and the "Send an email" action.</li>
+        <li><strong>"Zapier vs Power Automate for beginners"</strong> — watch a side-by-side so the difference in interface is clear in your head.</li>
+      </ul>
+    </section>
+
+    <nav class="lesson-nav">
+      <a class="nav-btn nav-back" href="day13.html">← Day 13: Quick Steps and add-ins</a>
+      <a class="nav-btn nav-next" href="index.html#module-4">Day 15: Using AI to draft →</a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Email Management Training — Day 14 of 24</p>
+    </div>
+  </footer>
+
+  <script src="day14.js"></script>
+</body>
+</html>
